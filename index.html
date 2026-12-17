@@ -1,0 +1,1810 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЗОЖ без фанатизма — и компания, с которой комфортно</title>
+<meta name="description" content="Квесты, короткие мастерские и лёгкое движение для подростков и молодых людей в Казани. Афиша города, места и реальные фото Казани.">
+<meta property="og:title" content="ЗОЖ без фанатизма — Казань">
+<meta property="og:description" content="Квесты, мастерские и движение. Без диет и нотаций. Казань, 12+.">
+<style>
+  :root{
+    --ink:#123a2c;
+    --ink-2:#0b2a20;
+    --lime:#d5f26b;
+    --lime-2:#b9e04a;
+    --coral:#ff6a3d;
+    --sand:#f7f2e6;
+    --sand-2:#efe7d4;
+    --white:#fff;
+    --tx:rgba(18,58,44,.72);
+    --txw:rgba(255,255,255,.8);
+    --line:rgba(18,58,44,.14);
+    --r:26px;
+    --max:1240px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--white);color:var(--ink);font-family:"Segoe UI","PT Sans",Arial,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.04}
+  p{margin:0}
+  a{color:inherit}
+  img{max-width:100%}
+  ul,ol{margin:0;padding:0;list-style:none}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 26px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 26px;font:inherit;font-weight:800;font-size:15.5px;line-height:1.1;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease,color .15s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn--lime{background:var(--lime);color:var(--ink-2)}
+  .btn--lime:hover{background:var(--lime-2)}
+  .btn--coral{background:var(--coral);color:#fff}
+  .btn--coral:hover{background:#e85526}
+  .btn--dark{background:var(--ink);color:#fff}
+  .btn--dark:hover{background:var(--ink-2)}
+  .btn--ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+  .btn--ghost:hover{background:rgba(255,255,255,.24)}
+  .btn--sand{background:var(--sand);color:var(--ink-2)}
+  .btn--sand:hover{background:#fff}
+  .btn--wide{width:100%}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:10px}
+
+  /* header */
+  .top{position:sticky;top:0;z-index:60;background:rgba(11,42,32,.92);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+  .top__in{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:66px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800;font-size:16.5px;line-height:1.1}
+  .logo__mk{width:40px;height:40px;border-radius:12px;background:var(--lime);display:grid;place-items:center;flex:none;padding:4px}
+  .logo__mk svg{width:100%;height:100%;display:block}
+  .logo small{display:block;font-size:10px;font-weight:700;color:rgba(255,255,255,.62);letter-spacing:.08em;text-transform:uppercase}
+  .nav{display:flex;gap:22px}
+  .nav a{color:rgba(255,255,255,.82);text-decoration:none;font-size:14.5px;font-weight:700;white-space:nowrap}
+  .nav a:hover{color:var(--lime)}
+  .top .btn{padding:11px 20px;font-size:14.5px}
+
+  /* billboard */
+  .bb{position:relative;background:var(--ink-2);color:#fff;overflow:hidden}
+  .bb__slides{position:relative;height:clamp(520px,calc(96vh - 66px),820px)}
+  .bb__slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility 0s linear .8s}
+  .bb__slide.is-on{opacity:1;visibility:visible;transition:opacity .8s ease,visibility 0s}
+  .bb__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .bb__slide.is-on .bb__img{animation:kb 7.5s ease-out forwards}
+  @keyframes kb{from{transform:scale(1.09)}to{transform:scale(1)}}
+  .bb__slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,30,23,.6) 0%,rgba(8,30,23,.22) 34%,rgba(8,30,23,.86) 100%)}
+  .bb__c{position:absolute;left:0;right:0;bottom:104px;z-index:2}
+  .bb__eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--lime);color:var(--ink-2);border-radius:999px;padding:7px 14px}
+  .bb__title{font-size:clamp(36px,6vw,84px);line-height:.98;margin:18px 0 18px;max-width:15em;text-shadow:0 6px 40px rgba(0,0,0,.35)}
+  .bb__title em{font-style:normal;color:var(--lime)}
+  .bb__sub{font-size:clamp(16px,1.5vw,20px);color:rgba(255,255,255,.88);max-width:34em;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  .bb__act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .bb__bar{position:absolute;left:0;right:0;bottom:0;z-index:3;border-top:1px solid rgba(255,255,255,.18);background:rgba(7,28,21,.55);backdrop-filter:blur(10px)}
+  .bb__barin{display:flex;align-items:center;gap:18px;padding:14px 0}
+  .bb__num{font-family:Georgia,"Times New Roman",serif;font-size:22px;color:var(--lime);min-width:76px}
+  .bb__num span{color:rgba(255,255,255,.55);font-size:15px}
+  .bb__dots{display:flex;gap:8px;flex:1;min-width:0;overflow:hidden}
+  .bb__dot{display:flex;align-items:center;gap:8px;border:0;background:transparent;color:rgba(255,255,255,.65);font:inherit;font-size:13px;font-weight:700;cursor:pointer;padding:7px 12px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+  .bb__dot b{font-family:Georgia,serif;font-weight:400;color:rgba(255,255,255,.45)}
+  .bb__dot:hover{color:#fff}
+  .bb__dot.is-on{background:rgba(255,255,255,.15);color:#fff}
+  .bb__dot.is-on b{color:var(--lime)}
+  .bb__arr{display:flex;gap:8px;margin-left:auto}
+  .bb__arrow{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-size:19px;line-height:1;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+  .bb__arrow:hover{background:var(--lime);border-color:var(--lime);color:var(--ink-2)}
+  .bb__prog{position:absolute;left:0;bottom:0;height:4px;width:100%;z-index:4;background:rgba(255,255,255,.14)}
+  .bb__prog i{display:block;height:100%;width:0;background:var(--lime)}
+
+  /* ticker */
+  .tick{background:var(--lime);color:var(--ink-2);overflow:hidden;padding:12px 0;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:13.5px}
+  .tick__t{display:flex;width:max-content;animation:tick 42s linear infinite}
+  .tick:hover .tick__t{animation-play-state:paused}
+  .tick__g{white-space:nowrap;padding-right:34px}
+  .tick__g i{font-style:normal;color:var(--coral);margin:0 12px}
+  @keyframes tick{to{transform:translateX(-50%)}}
+
+  /* sections */
+  .sec{padding:88px 0;position:relative}
+  .sec--sand{background:var(--sand)}
+  .sec--dark{background:var(--ink);color:#fff}
+  .head{max-width:840px;margin-bottom:36px}
+  .kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:7px 13px;border-radius:999px;background:var(--ink);color:var(--lime)}
+  .sec--dark .kick{background:var(--lime);color:var(--ink-2)}
+  .h2{font-size:clamp(32px,4.6vw,60px);line-height:1;margin:16px 0 14px}
+  .lead{font-size:clamp(16px,1.3vw,19px);color:var(--tx);max-width:48em}
+  .sec--dark .lead{color:var(--txw)}
+  .hl{color:var(--coral)}
+  .sec--dark .hl{color:var(--lime)}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+  .about__txt .h2{margin-bottom:18px}
+  .about__txt p{font-size:clamp(16px,1.25vw,18.5px);color:var(--tx);margin-top:14px}
+  .about__txt p.big{font-size:clamp(19px,1.7vw,24px);color:var(--ink);font-weight:600;line-height:1.32;margin-top:0}
+  .about__ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .about__ph img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block;aspect-ratio:1/1}
+  .about__ph img:first-child{grid-row:span 2;aspect-ratio:auto}
+  .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+  .num{background:var(--ink);color:#fff;border-radius:20px;padding:18px 18px 16px}
+  .num b{display:block;font-size:clamp(28px,2.8vw,40px);line-height:1;letter-spacing:-.03em}
+  .num b i{font-style:normal;color:var(--lime)}
+  .num span{display:block;margin-top:8px;font-size:12.5px;color:rgba(255,255,255,.74);line-height:1.32}
+  .num:nth-child(2n){background:var(--coral)}
+  .num:nth-child(2n) b i{color:#fff}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:12px}
+  .gal__i{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#1c4436}
+  .gal__i img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .gal__i:hover img{transform:scale(1.06)}
+  .gal__i figcaption{position:absolute;inset:auto 0 0 0;padding:44px 16px 14px;background:linear-gradient(180deg,transparent,rgba(6,24,18,.88));color:#fff;font-size:12.5px;line-height:1.3}
+  .gal__i figcaption b{display:block;font-size:16px;font-weight:800;letter-spacing:-.01em}
+  .gal__i figcaption span{display:block;opacity:.82;margin-top:2px}
+  .gal__i--big{grid-column:span 2;grid-row:span 2}
+  .gal__i--tall{grid-row:span 2}
+  .gal__i--wide{grid-column:span 2}
+  .gal__note{margin-top:18px;font-size:13px;color:rgba(255,255,255,.55);max-width:64em}
+
+  /* formats */
+  .fmt{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .fmt__c{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+  .fmt__c:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(18,58,44,.5)}
+  .fmt__ph{position:relative;aspect-ratio:4/3;background:var(--sand-2);overflow:hidden}
+  .fmt__ph img{width:100%;height:100%;object-fit:cover;display:block}
+  .fmt__n{position:absolute;left:14px;top:14px;background:var(--lime);color:var(--ink-2);border-radius:999px;padding:5px 11px;font-weight:800;font-size:13px}
+  .fmt__b{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px}
+  .fmt__b h3{font-size:21px;letter-spacing:-.02em}
+  .fmt__b p{font-size:14.5px;color:var(--tx)}
+
+  /* places */
+  .places{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .place{position:relative;border-radius:26px;overflow:hidden;background:var(--ink);color:#fff;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+  .place img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+  .place:hover img{transform:scale(1.06)}
+  .place::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,30,23,.05) 18%,rgba(8,30,23,.88) 100%)}
+  .place__b{padding:22px 22px 20px;display:grid;gap:6px}
+  .place__tg{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 10px;color:#fff}
+  .place h3{font-size:24px;letter-spacing:-.02em}
+  .place p{font-size:14.5px;color:rgba(255,255,255,.84)}
+  .place__f{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:14px;color:var(--lime);margin-top:4px;text-decoration:none}
+  .place--solid{background:var(--lime);color:var(--ink-2);justify-content:space-between;padding:22px}
+  .place--solid::after{display:none}
+  .place--solid .place__b{padding:0}
+  .place--solid .place__tg{background:rgba(18,58,44,.1);border-color:rgba(18,58,44,.25);color:var(--ink-2)}
+  .place--solid p{color:rgba(18,58,44,.8)}
+  .place--solid .place__f{color:var(--ink-2);text-decoration:underline;text-decoration-color:rgba(18,58,44,.4);text-underline-offset:3px}
+  .place--coral{background:var(--coral);color:#fff}
+  .place--coral .place__tg{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4);color:#fff}
+  .place--coral p{color:rgba(255,255,255,.9)}
+  .place--coral .place__f{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.5);text-underline-offset:3px}
+
+  /* quotes */
+  .qts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .qt{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:26px;padding:26px 26px 24px;display:flex;flex-direction:column;gap:12px;position:relative}
+  .qt__m{font-family:Georgia,"Times New Roman",serif;font-size:66px;line-height:.62;color:var(--lime);height:30px;display:block}
+  .qt__t{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+  .qt p{font-size:clamp(17px,1.55vw,22px);line-height:1.38;color:#fff;font-weight:600;letter-spacing:-.01em}
+  .qt--wide{grid-column:span 2}
+  .qt--own{background:var(--lime);border:0;color:var(--ink-2)}
+  .qt--own p{color:var(--ink-2)}
+  .qt--own .qt__m{color:var(--coral)}
+  .qt--own .qt__t{color:rgba(18,58,44,.65)}
+  .qt--coral{background:var(--coral);border:0}
+  .qt--coral p{color:#fff}
+  .qt--coral .qt__m{color:#fff}
+  .qt--coral .qt__t{color:rgba(255,255,255,.82)}
+
+  /* фотокаталог */
+  .pg{position:relative;background:#0a231b;color:#fff;overflow:hidden}
+  .pg__view{position:relative;height:clamp(300px,52vw,660px)}
+  .pg__slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s ease,visibility 0s linear .7s}
+  .pg__slide.is-on{opacity:1;visibility:visible;transition:opacity .7s ease,visibility 0s}
+  .pg__slide img{width:100%;height:100%;object-fit:cover;display:block}
+  .pg__slide.is-on img{animation:pgkb 5.2s ease-out forwards}
+  @keyframes pgkb{from{transform:scale(1.06)}to{transform:scale(1)}}
+  .pg__slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,26,20,.1) 40%,rgba(7,26,20,.8) 100%)}
+  .pg__cap{position:absolute;left:26px;right:26px;bottom:18px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;z-index:2;pointer-events:none}
+  .pg__cap b{display:block;font-size:clamp(17px,1.7vw,24px);font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 16px rgba(0,0,0,.55)}
+  .pg__num{font-family:Georgia,serif;font-size:clamp(15px,1.5vw,20px);color:var(--lime);white-space:nowrap}
+  .pg__num b{display:inline;font-family:inherit;font-size:inherit;text-shadow:none}
+  .pg__num i{font-style:normal;color:rgba(255,255,255,.65);font-size:.78em}
+  .pg__nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:rgba(7,26,20,.35);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:background .2s,border-color .2s,color .2s;backdrop-filter:blur(6px)}
+  .pg__nav:hover{background:var(--lime);border-color:var(--lime);color:var(--ink-2)}
+  .pg__nav--prev{left:16px}
+  .pg__nav--next{right:16px}
+  .pg__bar{height:4px;background:rgba(255,255,255,.14)}
+  .pg__bar i{display:block;height:100%;width:0;background:var(--lime)}
+  .pg__strip{display:flex;gap:8px;padding:12px 0 14px;overflow-x:auto;scrollbar-width:thin}
+  .pg__strip button{flex:none;width:72px;height:48px;padding:0;border:0;border-radius:8px;overflow:hidden;cursor:pointer;opacity:.5;transition:opacity .2s,transform .2s;background:#123a2c}
+  .pg__strip button img{width:100%;height:100%;object-fit:cover;display:block}
+  .pg__strip button.is-on,.pg__strip button:hover{opacity:1}
+  .pg__strip button.is-on{transform:translateY(-2px);box-shadow:0 0 0 2px var(--lime)}
+
+  /* карточка Аскара */
+  .askar{background:var(--ink);color:#fff;border-radius:28px;padding:28px 30px;display:flex;flex-wrap:wrap;align-items:center;gap:26px;margin-bottom:24px}
+  .askar__ava{display:block;width:124px;height:124px;border-radius:50%;overflow:hidden;flex:none;border:3px solid var(--lime);background:var(--lime)}
+  .askar__ava img{width:100%;height:100%;object-fit:cover;display:block}
+  .askar__b{flex:1 1 340px;min-width:240px}
+  .askar__tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--lime);color:var(--ink-2);border-radius:999px;padding:5px 12px}
+  .askar__b h3{font-size:clamp(24px,2.6vw,34px);line-height:1.06;margin:10px 0 8px}
+  .askar__b p{font-size:15.5px;color:rgba(255,255,255,.82);max-width:46em}
+  .askar__stats{display:flex;flex-wrap:wrap;gap:22px;margin:14px 0 16px}
+  .askar__stats b{display:block;font-size:22px;letter-spacing:-.02em;line-height:1;color:var(--lime)}
+  .askar__stats span{display:block;font-size:12px;color:rgba(255,255,255,.65);margin-top:4px}
+  .askar__b .btn{align-self:flex-start}
+
+  @media (max-width:680px){
+    .qts{grid-template-columns:1fr}
+    .qt--wide{grid-column:auto}
+    .askar{padding:22px 20px;gap:16px}
+    .askar__ava{width:92px;height:92px}
+    .pg__view{height:260px}
+    .pg__nav{width:42px;height:42px;font-size:18px}
+    .pg__nav--prev{left:8px}
+    .pg__nav--next{right:8px}
+    .pg__cap{left:16px;right:16px;bottom:12px}
+  }
+
+  /* afisha */
+  .af-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
+  .af-stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+  .af-stat b{display:block;font-size:clamp(30px,3vw,42px);letter-spacing:-.03em;line-height:1}
+  .af-stat span{display:block;margin-top:6px;font-size:13px;color:var(--tx)}
+  .af-filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+  .af-chip{font:inherit;font-size:14px;font-weight:800;cursor:pointer;border-radius:999px;padding:10px 16px;border:1.5px solid var(--line);background:#fff;color:var(--ink);transition:background .15s,color .15s,border-color .15s}
+  .af-chip:hover{border-color:var(--ink)}
+  .af-chip.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .af-chip--lucky{background:var(--coral);border-color:var(--coral);color:#fff;margin-left:auto}
+  .af-chip--lucky:hover{background:#e85526;border-color:#e85526}
+  .af-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .af-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px;cursor:pointer;transition:transform .18s,box-shadow .18s;position:relative}
+  .af-card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(18,58,44,.5)}
+  .af-card[hidden]{display:none}
+  .af-card__when{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--coral);border-radius:999px;padding:5px 11px}
+  .af-card[data-tags*="sport"] .af-card__when{background:var(--ink)}
+  .af-card[data-tags*="holiday"] .af-card__when{background:var(--coral)}
+  .af-card[data-tags*="nature"] .af-card__when{background:#2f7d4f}
+  .af-card[data-tags*="holiday"] .af-card__when{background:var(--coral)}
+  .af-card h3{font-size:20px;line-height:1.16;letter-spacing:-.02em}
+  .af-card__place{font-size:13px;color:var(--tx)}
+  .af-card__lead{font-size:14.5px;color:var(--tx)}
+  .af-card__tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+  .af-card__tags span{font-size:11.5px;font-weight:700;color:var(--ink);background:var(--sand);border-radius:999px;padding:3px 10px}
+  .af-card__more{font:inherit;font-size:13.5px;font-weight:800;color:var(--ink);background:none;border:0;padding:0;text-align:left;cursor:pointer;width:max-content;text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px;text-underline-offset:4px}
+  .af-card__more:hover{color:var(--coral)}
+  .af-src{margin-top:22px;font-size:13.5px;color:var(--tx);max-width:60em}
+
+  /* modal */
+  .af-modal[hidden]{display:none}
+  .af-modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:18px}
+  .af-modal__backdrop{position:absolute;inset:0;background:rgba(7,28,21,.72);backdrop-filter:blur(4px)}
+  .af-modal__box{position:relative;background:#fff;border-radius:26px;max-width:640px;width:100%;max-height:min(86vh,760px);overflow:auto;padding:30px 30px 26px;box-shadow:0 40px 90px -30px rgba(0,0,0,.55)}
+  .af-modal__x{position:absolute;right:14px;top:14px;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--sand);font-size:22px;line-height:1;cursor:pointer;color:var(--ink);font-family:inherit}
+  .af-modal__x:hover{background:var(--lime)}
+  .af-modal__body{display:grid;gap:12px}
+  .af-modal__eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+  .af-modal__body h3{font-size:28px;line-height:1.08;letter-spacing:-.02em;padding-right:44px}
+  .af-modal__body p{font-size:15.5px;color:var(--tx)}
+  .af-modal__body .af-modal__when{font-size:15px;font-weight:800;color:var(--ink)}
+  .af-modal__body ul{display:grid;gap:8px;font-size:15px;color:var(--tx)}
+  .af-modal__body ul li{display:flex;gap:10px}
+  .af-modal__body ul li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-top:8px}
+  .af-modal__body .af-modal__src{font-size:13px;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+  body.af-modal-open{overflow:hidden}
+
+  /* own events */
+  .evs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .ev{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+  .ev__top{padding:22px 24px 18px;display:flex;gap:16px;align-items:flex-start;justify-content:space-between;border-bottom:1px solid var(--line)}
+  .ev__d{flex:none;background:var(--ink);color:#fff;border-radius:16px;padding:9px 12px;text-align:center;line-height:1;min-width:64px}
+  .ev__d b{display:block;font-size:28px;letter-spacing:-.03em}
+  .ev__d span{display:block;margin-top:4px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+  .ev__tg{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--coral)}
+  .ev h3{font-size:22px;margin-top:6px;line-height:1.1}
+  .ev__b{padding:18px 24px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .ev__meta{display:grid;gap:6px;font-size:14.5px;color:var(--tx)}
+  .ev__meta li{display:flex;gap:8px}
+  .ev__b .btn{margin-top:auto}
+  .ev--soon{background:var(--ink);color:#fff;border:0;padding:28px;justify-content:center;gap:12px;align-items:center;text-align:center}
+  .ev--soon h3{color:#fff;font-size:26px}
+  .ev--soon p{color:rgba(255,255,255,.78);font-size:15px}
+
+  /* bloggers */
+  .blogs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .blog{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+  .blog__ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+  .blog__ph img{width:100%;height:100%;object-fit:cover;display:block}
+  .blog__tg{position:absolute;left:12px;top:12px;background:var(--lime);color:var(--ink-2);font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 10px}
+  .blog__b{padding:18px 20px 20px;display:grid;gap:6px}
+  .blog__b h3{font-size:20px;letter-spacing:-.02em}
+  .blog__b p{font-size:14.5px;color:var(--tx)}
+  .blog__meta{font-size:12px;color:var(--tx);margin-top:4px;font-weight:700}
+
+  /* how */
+  .how{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .how li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 18px}
+  .how em{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:var(--ink-2);font-style:normal;font-weight:800;font-size:14px;margin-bottom:12px}
+  .how b{display:block;font-size:16px;letter-spacing:-.01em;margin-bottom:6px}
+  .how span{font-size:13.5px;color:var(--tx)}
+
+  /* partners */
+  .parts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .part{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}
+  .plogo{width:64px;height:64px;border-radius:18px;flex:none;display:grid;place-items:center;font-weight:800;font-size:20px;letter-spacing:-.02em;background:var(--lime);color:var(--ink-2)}
+  .part:nth-child(2) .plogo{background:var(--sand-2)}
+  .part:nth-child(3) .plogo{background:var(--ink);color:var(--lime)}
+  .part h3{font-size:18px;letter-spacing:-.02em;margin-bottom:5px}
+  .part p{font-size:14px;color:var(--tx)}
+  .part-note{margin-top:22px;background:var(--ink);color:#fff;border-radius:22px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  .part-note p{max-width:38em;color:rgba(255,255,255,.85);font-size:16px}
+
+  /* team */
+  .team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .mem{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+  .mem img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .mem__b{padding:18px 20px 22px}
+  .mem__b h3{font-size:20px}
+  .mem__b h3 span{font-weight:600;color:var(--tx);font-size:14px;letter-spacing:0}
+  .mem__b p{margin-top:6px;font-size:14.5px;color:var(--tx)}
+  .team__note{margin-top:22px;font-size:15.5px;color:var(--tx)}
+  .team__note a{font-weight:800;color:var(--ink)}
+
+  /* reviews */
+  .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rev{background:var(--sand);border-radius:24px;padding:24px 22px;display:flex;flex-direction:column;gap:12px}
+  .rev p{font-size:16px}
+  .rev p::before{content:"«";color:var(--coral);font-family:Georgia,serif;font-size:26px;line-height:0;margin-right:2px}
+  .rev p::after{content:"»";color:var(--coral);font-family:Georgia,serif;font-size:26px;line-height:0;margin-left:2px}
+  .rev b{font-size:14.5px;margin-top:auto}
+
+  /* forms */
+  .forms-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .frm{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px}
+  .frm h3{font-size:22px;letter-spacing:-.02em}
+  .frm p{font-size:14.5px;color:rgba(255,255,255,.78)}
+  .frm ul{display:grid;gap:6px;font-size:14px;color:rgba(255,255,255,.78)}
+  .frm ul li{display:flex;gap:8px}
+  .frm ul li::before{content:"—";color:var(--lime);flex:none}
+  .frm .btn{margin-top:auto}
+  .frm__alt{font-size:12.5px;color:rgba(255,255,255,.6)}
+  .qrbox{margin-top:18px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;background:var(--lime);color:var(--ink-2);border-radius:24px;padding:22px 24px}
+  .qrbox img{width:132px;height:132px;background:#fff;border-radius:14px;padding:6px;display:block}
+  .qrbox h3{font-size:24px;margin-bottom:6px}
+  .qrbox p{font-size:15px;color:rgba(18,58,44,.82);max-width:34em}
+  .qrbox code{font-size:12px;color:rgba(18,58,44,.75);word-break:break-all}
+
+  /* socials */
+  .socials{display:flex;flex-wrap:wrap;gap:12px}
+  .soc{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px 18px 10px 10px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+  .soc:hover{transform:translateY(-2px);box-shadow:0 16px 30px -22px rgba(18,58,44,.5)}
+  .soc__ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+  .soc__ic svg{width:24px;height:24px}
+  .soc b{display:block;font-size:14px}
+  .soc span{display:block;font-size:12px;color:var(--tx)}
+  .ic-tg{background:#2aabee}
+  .ic-vk{background:#0077ff}
+  .ic-max{background:#00154f}
+  .ic-ig{background:linear-gradient(135deg,#f9ce34,#ee2a7b,#6228d7)}
+  .hint{font-size:13px;color:var(--tx);margin-top:12px;max-width:56em}
+
+  /* footer */
+  .foot{background:var(--ink-2);color:#dbe7df;padding:54px 0 30px}
+  .foot__g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:38px}
+  .foot h4{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);margin-bottom:14px}
+  .foot ul{display:grid;gap:8px;font-size:14.5px}
+  .foot a{color:#fff;text-decoration:none}
+  .foot a:hover{color:var(--lime)}
+  .foot .logo{color:#fff}
+  .foot .logo small{color:rgba(255,255,255,.55)}
+  .foot__tag{margin-top:12px;font-size:14px;color:rgba(255,255,255,.62);max-width:26em}
+  .foot__soc{display:flex;gap:8px;margin-top:14px}
+  .foot__soc a{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.1);display:grid;place-items:center}
+  .foot__soc svg{width:18px;height:18px}
+  .foot__b{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:13px;color:rgba(255,255,255,.55)}
+
+  @media (max-width:1050px){
+    .nav{display:none}
+    .about{grid-template-columns:1fr;gap:30px}
+    .fmt{grid-template-columns:repeat(2,1fr)}
+    .places{grid-template-columns:repeat(2,1fr)}
+    .af-grid{grid-template-columns:repeat(2,1fr)}
+    .evs,.blogs,.team,.revs,.forms-grid,.parts{grid-template-columns:repeat(2,1fr)}
+    .how{grid-template-columns:repeat(3,1fr)}
+    .gal{grid-template-columns:repeat(3,1fr)}
+    .foot__g{grid-template-columns:1fr 1fr}
+    .nums{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:680px){
+    body{font-size:16px}
+    .wrap{padding:0 18px}
+    .sec{padding:56px 0}
+    .fmt,.places,.af-grid,.evs,.blogs,.team,.revs,.forms-grid,.parts,.how,.gal{grid-template-columns:1fr}
+    .gal{grid-auto-rows:230px}
+    .gal__i--big,.gal__i--tall,.gal__i--wide{grid-column:auto;grid-row:auto}
+    .af-stats{grid-template-columns:repeat(2,1fr)}
+    .af-chip--lucky{margin-left:0}
+    .bb__slides{height:calc(88vh - 66px);min-height:520px;max-height:700px}
+    .bb__c{bottom:82px}
+    .bb__dots{display:none}
+    .bb__num{display:none}
+    .bb__arr{margin-left:auto}
+    .bb__title{font-size:clamp(32px,9vw,54px)}
+    .top .btn{padding:10px 15px;font-size:13.5px}
+    .foot__g{grid-template-columns:1fr;gap:28px}
+    .af-modal{padding:10px}
+    .af-modal__box{padding:24px 18px 20px}
+    .af-modal__body h3{font-size:23px}
+    .qrbox img{width:110px;height:110px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top">
+      <span class="logo__mk" aria-hidden="true"><svg viewBox="0 0 100 100" role="img" aria-label="Логотип: яблоко с людьми и ростками"><path d="M50 24c-3-8 2-15 10-18 1 9-3 15-10 18z" fill="#7cb342"/><path d="M51 24c3-8-1-14-9-16-1 8 2 14 9 16z" fill="#8bc34a"/><path d="M50 26c-16 0-28 12-28 28 0 14 11 26 25 26 2 0 3-2 3-2s1 2 3 2c14 0 25-12 25-26 0-16-12-28-28-28z" fill="none" stroke="#0d5c2e" stroke-width="5" stroke-linejoin="round"/><path d="M72 56l6 6c3 3 3 8 0 11" fill="none" stroke="#0d5c2e" stroke-width="5" stroke-linecap="round"/><g fill="#8bc34a"><circle cx="38" cy="45" r="4"/><circle cx="62" cy="45" r="4"/><path d="M30 72c0-8 4-16 8-16s6 8 6 16z"/><path d="M70 72c0-8-4-16-8-16s-6 8-6 16z"/><rect x="45" y="62" width="10" height="12" rx="2"/></g><g fill="#0d5c2e"><rect x="33" y="60" width="5" height="10" rx="1"/><rect x="62" y="60" width="5" height="10" rx="1"/></g></svg></span>
+      <span>ЗОЖ без фанатизма<small>Казань · 12+</small></span>
+    </a>
+    <nav class="nav" aria-label="Навигация">
+      <a href="#about">О проекте</a>
+      <a href="#kazan">Казань</a>
+      <a href="#photo">Фото</a>
+      <a href="#afisha">Афиша</a>
+      <a href="#places">Куда сходить</a>
+      <a href="#people">Люди</a>
+      <a href="#team">Команда</a>
+    </nav>
+    <a class="btn btn--lime" href="#forms">Записаться</a>
+  </div>
+</header>
+
+<!-- БИЛБОРД -->
+<section class="bb" id="bb" aria-roledescription="карусель" aria-label="Билборд: ЗОЖ без фанатизма в Казани">
+  <div class="bb__slides">
+    <article class="bb__slide is-on" aria-hidden="false">
+      <img class="bb__img" src="img/kazan-kul-sharif.jpg" alt="Мечеть Кул-Шариф в Казанском Кремле">
+      <div class="bb__c">
+        <div class="wrap">
+          <span class="bb__eyebrow">Казань · 12+</span>
+          <h1 class="bb__title">ЗОЖ без фанатизма — <em>и компания, с которой комфортно</em></h1>
+          <p class="bb__sub">Квесты, короткие мастерские и лёгкое движение для подростков и молодёжи. Без жёстких диет, без списков «нельзя» и без скучных лекций.</p>
+          <div class="bb__act">
+            <a class="btn btn--lime" href="#afisha">Афиша Казани</a>
+            <a class="btn btn--ghost" href="#events">Наши события</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="bb__slide" aria-hidden="true">
+      <img class="bb__img" src="img/kazan-quay-1.jpg" alt="Кремлёвская набережная Казани и вид на Кремль через Казанку" loading="lazy">
+      <div class="bb__c">
+        <div class="wrap">
+          <span class="bb__eyebrow">Кремлёвская набережная</span>
+          <h2 class="bb__title">Двигайся по Казани <em>в своём темпе</em></h2>
+          <p class="bb__sub">Пробежка по набережной, разминка в парке, лёгкая зарядка перед мастерской — без нормативов и секундомера.</p>
+          <div class="bb__act">
+            <a class="btn btn--lime" href="#places">Куда сходить</a>
+            <a class="btn btn--ghost" href="#what">Что мы делаем</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="bb__slide" aria-hidden="true">
+      <img class="bb__img" src="img/hero.jpg" alt="Компания подростков и молодых людей на встрече проекта" loading="lazy">
+      <div class="bb__c">
+        <div class="wrap">
+          <span class="bb__eyebrow">Наши встречи</span>
+          <h2 class="bb__title">Компания, с которой <em>не страшно попробовать</em></h2>
+          <p class="bb__sub">Приходи один или с друзьями. Обычно это 1,5 часа — и никто не спросит про твой вес.</p>
+          <div class="bb__act">
+            <a class="btn btn--coral" href="#forms">Записаться</a>
+            <a class="btn btn--ghost" href="#about">О проекте</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="bb__slide" aria-hidden="true">
+      <img class="bb__img" src="img/kazan-black-lake.jpg" alt="Парк «Чёрное озеро» в Казани" loading="lazy">
+      <div class="bb__c">
+        <div class="wrap">
+          <span class="bb__eyebrow">Зима в Казани</span>
+          <h2 class="bb__title">Зимой — на каток, <em>а не на диван</em></h2>
+          <p class="bb__sub">«Шугалак» у Центра семьи «Казан», каток и фестиваль Авербуха на Чёрном озере, 249 событий в парках — афиша уже на сайте.</p>
+          <div class="bb__act">
+            <a class="btn btn--lime" href="#afisha">Афиша Казани</a>
+            <a class="btn btn--ghost" href="#kazan">Наша Казань</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="bb__slide" aria-hidden="true">
+      <img class="bb__img" src="img/kazan-kaban.jpg" alt="Набережная озера Кабан в Казани" loading="lazy">
+      <div class="bb__c">
+        <div class="wrap">
+          <span class="bb__eyebrow">Набережная Кабана</span>
+          <h2 class="bb__title">Город, в котором есть <em>где выдохнуть</em></h2>
+          <p class="bb__sub">Набережная Кабана, Кремлёвская, Горкинско-Ометьевский лес и десятки парков. Смотри фото реальных мест — и вперёд.</p>
+          <div class="bb__act">
+            <a class="btn btn--lime" href="#kazan">Наша Казань</a>
+            <a class="btn btn--ghost" href="#places">Куда сходить</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="bb__bar">
+    <div class="wrap bb__barin">
+      <div class="bb__num"><b id="bb-cur">01</b> <span>/ 05</span></div>
+      <div class="bb__dots" role="tablist" aria-label="Слайды билборда">
+        <button type="button" class="bb__dot is-on" data-go="0" role="tab" aria-selected="true"><b>01</b> Главное</button>
+        <button type="button" class="bb__dot" data-go="1" role="tab" aria-selected="false"><b>02</b> Набережная</button>
+        <button type="button" class="bb__dot" data-go="2" role="tab" aria-selected="false"><b>03</b> Наши встречи</button>
+        <button type="button" class="bb__dot" data-go="3" role="tab" aria-selected="false"><b>04</b> Зима</button>
+        <button type="button" class="bb__dot" data-go="4" role="tab" aria-selected="false"><b>05</b> Казань</button>
+      </div>
+      <div class="bb__arr">
+        <button type="button" class="bb__arrow" id="bb-prev" aria-label="Предыдущий слайд">←</button>
+        <button type="button" class="bb__arrow" id="bb-next" aria-label="Следующий слайд">→</button>
+      </div>
+    </div>
+  </div>
+  <div class="bb__prog" aria-hidden="true"><i id="bb-bar"></i></div>
+</section>
+
+<!-- БЕГУЩАЯ СТРОКА -->
+<div class="tick" aria-hidden="true">
+  <div class="tick__t">
+    <div class="tick__g">Сон <i>•</i> Движение <i>•</i> Перекус <i>•</i> Без диет <i>•</i> Без нотаций <i>•</i> Казань <i>•</i> Зима в парках: 249 событий <i>•</i> Каток «Шугалак» с 25 декабря <i>•</i> Казанский марафон — 30 апреля <i>•</i></div>
+    <div class="tick__g">Сон <i>•</i> Движение <i>•</i> Перекус <i>•</i> Без диет <i>•</i> Без нотаций <i>•</i> Казань <i>•</i> Зима в парках: 249 событий <i>•</i> Каток «Шугалак» с 25 декабря <i>•</i> Казанский марафон — 30 апреля <i>•</i></div>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- О ПРОЕКТЕ -->
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="about__txt">
+      <span class="kick">О проекте</span>
+      <h2 class="h2">Пространство, где <span class="hl">интересно пробовать</span></h2>
+      <p class="big">Мы создаём пространство, где подросткам и молодым людям интересно пробовать что-то новое: чуть больше двигаться, лучше питаться, высыпаться, разбираться со стрессом.</p>
+      <p>Нам не нужно никого «призывать» и давить — здесь всё строится на доверии и играх.</p>
+      <p>Если тебе кажется, что про ЗОЖ говорят скучно и строго, попробуй прийти. Скорее всего, будет иначе.</p>
+      <div class="nums">
+        <div class="num"><b data-count="68">68<i>%</i></b><span>жителей Казани регулярно занимаются спортом</span></div>
+        <div class="num"><b data-count="249">249</b><span>событий в парках этой зимой</span></div>
+        <div class="num"><b data-count="26">26</b><span>общественных пространств города</span></div>
+        <div class="num"><b>0<i>₽</i></b><span>вход на городские события</span></div>
+      </div>
+    </div>
+    <div class="about__ph">
+      <img src="img/hero.jpg" alt="Компания подростков и молодых людей на встрече проекта">
+      <img src="img/mini-01.jpg" alt="Игровая разминка на встрече">
+      <img src="img/mini-14.jpg" alt="Зарядка в парке">
+    </div>
+  </div>
+</section>
+
+<!-- НАША КАЗАНЬ -->
+<section class="sec sec--dark" id="kazan">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Наша Казань</span>
+      <h2 class="h2">Город, в котором <span class="hl">мы двигаемся</span></h2>
+      <p class="lead">Настоящие места Казани: Кремль, набережные, парки и катки. Это не «открытки из интернета», а город, который у тебя за окном.</p>
+    </div>
+
+    <div class="gal">
+      <figure class="gal__i gal__i--big"><img src="img/kazan-kul-sharif.jpg" alt="Мечеть Кул-Шариф в Казанском Кремле" loading="lazy"><figcaption><b>Кул-Шариф</b><span>Казанский Кремль</span></figcaption></figure>
+      <figure class="gal__i gal__i--tall"><img src="img/kazan-suyumbike.jpg" alt="Башня Сююмбике в Казанском Кремле" loading="lazy"><figcaption><b>Башня Сююмбике</b><span>Казанский Кремль</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-kremlin.jpg" alt="Стены и башни Казанского Кремля" loading="lazy"><figcaption><b>Казанский Кремль</b><span>Объект ЮНЕСКО</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-panorama.jpg" alt="Панорама Казани с высоты" loading="lazy"><figcaption><b>Панорама Казани</b><span>Город с высоты</span></figcaption></figure>
+      <figure class="gal__i gal__i--wide"><img src="img/kazan-quay-1.jpg" alt="Кремлёвская набережная и вид на Кремль через Казанку" loading="lazy"><figcaption><b>Кремлёвская набережная</b><span>Трасса для бега и прогулок</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-quay-2.jpg" alt="Кремлёвская набережная" loading="lazy"><figcaption><b>Кремлёвская набережная</b><span>Прогулочная зона</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-quay-3.jpg" alt="Кремлёвская набережная" loading="lazy"><figcaption><b>Кремлёвская набережная</b><span>Вдоль Казанки</span></figcaption></figure>
+      <figure class="gal__i gal__i--wide"><img src="img/kazan-kaban.jpg" alt="Набережная озера Кабан" loading="lazy"><figcaption><b>Озеро Кабан</b><span>Набережная и беговой центр</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-black-lake.jpg" alt="Парк «Чёрное озеро»" loading="lazy"><figcaption><b>Парк «Чёрное озеро»</b><span>Главный каток города</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-family-center.jpg" alt="Центр семьи «Казан»" loading="lazy"><figcaption><b>Центр семьи «Казан»</b><span>Каток «Шугалак» с 25 декабря</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-quay-4.jpg" alt="Кремлёвская набережная" loading="lazy"><figcaption><b>Кремлёвская набережная</b><span>Вид на Кремль</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-kaban-2.jpg" alt="Нижний Кабан" loading="lazy"><figcaption><b>Нижний Кабан</b><span>Прогулки у воды</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-sport-palace.jpg" alt="Дворец спорта в Казани" loading="lazy"><figcaption><b>Дворец спорта</b><span>Спортивная Казань</span></figcaption></figure>
+      <figure class="gal__i"><img src="img/kazan-family-center-2.jpg" alt="Центр семьи «Казан» и набережная" loading="lazy"><figcaption><b>«Чаша»</b><span>Лёд вокруг Центра семьи «Казан»</span></figcaption></figure>
+    </div>
+
+    <p class="gal__note">Фото: Wikimedia Commons (CC BY-SA) — Кул-Шариф, Сююмбике, Кремль, панорама, Кремлёвская набережная, озёра Кабан, парк «Чёрное озеро», Центр семьи «Казан», Дворец спорта.</p>
+  </div>
+</section>
+
+<!-- ФОТОКАТАЛОГ -->
+<section class="sec" id="photo">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Фотокаталог</span>
+      <h2 class="h2">Как это было <span class="hl">на наших встречах</span></h2>
+      <p class="lead">22 кадра с мероприятий: игры, тренировки, праздники и выезды. Листай стрелками, выбирай кадр в ленте миниатюр — или просто смотри, фото меняются сами.</p>
+    </div>
+  </div>
+  <div class="pg" id="pg" aria-roledescription="карусель" aria-label="Фотокаталог мероприятий">
+    <div class="pg__view">
+      <div class="pg__slide is-on"><img src="img/gal-01.jpg" alt="Игровая разминка"></div>
+      <div class="pg__slide"><img src="img/gal-02.jpg" alt="Полоса препятствий" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-03.jpg" alt="Карта маршрута: объясняем задания" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-04.jpg" alt="Верёвочный курс" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-05.jpg" alt="Новогоднее представление" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-06.jpg" alt="Набережная Казанки с высоты" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-07.jpg" alt="Подвижные игры на траве" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-08.jpg" alt="Игровая программа в музее" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-09.jpg" alt="Настольный теннис" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-10.jpg" alt="Экскурсия на выставке" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-11.jpg" alt="Лыжная прогулка" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-12.jpg" alt="Танцевальная разминка" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-13.jpg" alt="Городская экскурсия" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-14.jpg" alt="Зарядка в парке" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-15.jpg" alt="Пробежка у Кремля" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-16.jpg" alt="Весёлые старты" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-17.jpg" alt="Квест в лесу" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-18.jpg" alt="Праздник в парке" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-19.jpg" alt="Фестиваль на поляне" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-20.jpg" alt="Закат на поляне" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-21.jpg" alt="Лекция в зале" loading="lazy"></div>
+      <div class="pg__slide"><img src="img/gal-22.jpg" alt="Забег на стадионе" loading="lazy"></div>
+      <button type="button" class="pg__nav pg__nav--prev" id="pg-prev" aria-label="Предыдущее фото">←</button>
+      <button type="button" class="pg__nav pg__nav--next" id="pg-next" aria-label="Следующее фото">→</button>
+      <div class="pg__cap"><b id="pg-cap">Игровая разминка</b><span class="pg__num"><b id="pg-cur">01</b> <i>/ 22</i></span></div>
+    </div>
+    <div class="pg__bar" aria-hidden="true"><i id="pg-bar"></i></div>
+    <div class="wrap">
+      <div class="pg__strip" id="pg-strip" aria-label="Миниатюры фотокаталога">
+        <button type="button" class="pg__thumb is-on" data-go="0" aria-label="Фото 1"><img src="img/thumb-01.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="1" aria-label="Фото 2"><img src="img/thumb-02.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="2" aria-label="Фото 3"><img src="img/thumb-03.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="3" aria-label="Фото 4"><img src="img/thumb-04.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="4" aria-label="Фото 5"><img src="img/thumb-05.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="5" aria-label="Фото 6"><img src="img/thumb-06.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="6" aria-label="Фото 7"><img src="img/thumb-07.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="7" aria-label="Фото 8"><img src="img/thumb-08.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="8" aria-label="Фото 9"><img src="img/thumb-09.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="9" aria-label="Фото 10"><img src="img/thumb-10.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="10" aria-label="Фото 11"><img src="img/thumb-11.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="11" aria-label="Фото 12"><img src="img/thumb-12.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="12" aria-label="Фото 13"><img src="img/thumb-13.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="13" aria-label="Фото 14"><img src="img/thumb-14.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="14" aria-label="Фото 15"><img src="img/thumb-15.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="15" aria-label="Фото 16"><img src="img/thumb-16.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="16" aria-label="Фото 17"><img src="img/thumb-17.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="17" aria-label="Фото 18"><img src="img/thumb-18.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="18" aria-label="Фото 19"><img src="img/thumb-19.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="19" aria-label="Фото 20"><img src="img/thumb-20.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="20" aria-label="Фото 21"><img src="img/thumb-21.jpg" alt="" loading="lazy"></button>
+        <button type="button" class="pg__thumb" data-go="21" aria-label="Фото 22"><img src="img/thumb-22.jpg" alt="" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЧТО ДЕЛАЕМ -->
+<section class="sec sec--sand" id="what">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Что делаем</span>
+      <h2 class="h2">Четыре формата — <span class="hl">выбирай по настроению</span></h2>
+      <p class="lead">Можно прийти на одно событие, а можно ходить регулярно. Никаких обязательств на год вперёд.</p>
+    </div>
+
+    <div class="fmt">
+      <article class="fmt__c">
+        <div class="fmt__ph"><img src="img/quest.jpg" alt="Квест «Здоровый город»" loading="lazy"><span class="fmt__n">01</span></div>
+        <div class="fmt__b">
+          <h3>Квесты</h3>
+          <p>История с персонажами и заданиями. Можно приходить целой компанией из класса. В конце — ощущение, что ты всё сделал, и маленький приз. Это точно не «уборка территории».</p>
+        </div>
+      </article>
+      <article class="fmt__c">
+        <div class="fmt__ph"><img src="img/workshop.jpg" alt="Творческая мастерская проекта" loading="lazy"><span class="fmt__n">02</span></div>
+        <div class="fmt__b">
+          <h3>Мастерские</h3>
+          <p>Короткие встречи на 30–60 минут: как высыпаться, как выбирать полезные перекусы, как справляться с тревогой, что такое цифровая гигиена. На каждой — здоровый перекус и вода.</p>
+        </div>
+      </article>
+      <article class="fmt__c">
+        <div class="fmt__ph"><img src="img/movement.jpg" alt="Разминка на встрече проекта" loading="lazy"><span class="fmt__n">03</span></div>
+        <div class="fmt__b">
+          <h3>Движение и зарядки</h3>
+          <p>Короткие разминки в начале встречи и активные игры в течение события. Не тренировка на результат — просто подвигаться и проснуться. Не любишь спорт? Нормально.</p>
+        </div>
+      </article>
+      <article class="fmt__c">
+        <div class="fmt__ph"><img src="img/snacks.jpg" alt="Перекус на встрече проекта" loading="lazy"><span class="fmt__n">04</span></div>
+        <div class="fmt__b">
+          <h3>Программы и перекусы</h3>
+          <p>Серия встреч с одной темой: «Неделя с режимом» — как ложиться вовремя, как есть без стресса, как не сидеть весь день в телефоне. Без подсчёта калорий.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ЦИТАТЫ -->
+<section class="sec sec--dark" id="quotes">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Цитаты</span>
+      <h2 class="h2">Во что мы верим <span class="hl">без занудства</span></h2>
+      <p class="lead">Пять мыслей о здоровом образе жизни, с которыми мы согласны, и три наших собственных — от команды «ЗОЖ без фанатизма».</p>
+    </div>
+    <div class="qts">
+      <article class="qt">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Гибкость вместо жёстких правил</span>
+        <p>«ЗОЖ — это не жёсткий свод правил, а всего лишь рекомендации. Образ жизни должен быть не идеально здоровым, а нормальным».</p>
+      </article>
+      <article class="qt">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Фокус на качество жизни</span>
+        <p>«ЗОЖ — это про яркую жизнь, а не про запреты».</p>
+      </article>
+      <article class="qt qt--wide">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Внимание к сигналам тела</span>
+        <p>Постоянная усталость, жажда, судороги или зябкость — это не просто «лень», а повод проверить сон, уровень стресса или дефициты в организме.</p>
+      </article>
+      <article class="qt">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Личная ответственность</span>
+        <p>«Никто лучше тебя не может позаботиться о твоём здоровье — лучший доктор ты сам».</p>
+      </article>
+      <article class="qt">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Профилактика вместо лечения</span>
+        <p>Регулярная ходьба, гимнастика и базовый режим дня сохраняют ресурс организма гораздо эффективнее, чем попытки «починить» его во время болезни.</p>
+      </article>
+      <article class="qt qt--own qt--wide">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Мы так считаем</span>
+        <p>«ЗОЖ без фанатизма — это когда после яблока не чувствуешь вины».</p>
+      </article>
+      <article class="qt qt--own qt--coral">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Мы так считаем</span>
+        <p>«Лучшая тренировка — та, на которую ты пришёл с удовольствием, а не из-под палки».</p>
+      </article>
+      <article class="qt qt--own">
+        <span class="qt__m" aria-hidden="true">“</span>
+        <span class="qt__t">Мы так считаем</span>
+        <p>«Сон — это не лень, а часть плана».</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- КУДА СХОДИТЬ -->
+<section class="sec" id="places">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Куда сходить</span>
+      <h2 class="h2">Места Казани, где <span class="hl">двигаться не скучно</span></h2>
+      <p class="lead">Не только наши встречи. Городские пространства, где можно бесплатно или недорого подвигаться и просто выдохнуть.</p>
+    </div>
+
+    <div class="places">
+      <article class="place">
+        <img src="img/kazan-quay-2.jpg" alt="Кремлёвская набережная Казани" loading="lazy">
+        <div class="place__b">
+          <span class="place__tg">Набережная</span>
+          <h3>Кремлёвская набережная</h3>
+          <p>Около 1,5 км прямой трассы вдоль Казанки: бег, ролики, велосипед. Зимой — новогодний городок, ярмарка и каток.</p>
+          <span class="place__f">Рядом: Кремль и «УРАМ» →</span>
+        </div>
+      </article>
+      <article class="place">
+        <img src="img/kazan-kaban.jpg" alt="Набережная озера Кабан в Казани" loading="lazy">
+        <div class="place__b">
+          <span class="place__tg">Набережная · бег</span>
+          <h3>Набережная озера Кабан</h3>
+          <p>Дорожки для бега и велосипеда, павильон с кофейней и беговым центром. Здесь стартуют городские экскурсии и проходят зимние маркеты.</p>
+          <span class="place__f">Беговой центр · экскурсии →</span>
+        </div>
+      </article>
+      <article class="place">
+        <img src="img/kazan-black-lake.jpg" alt="Парк «Чёрное озеро»" loading="lazy">
+        <div class="place__b">
+          <span class="place__tg">Парк · каток</span>
+          <h3>Парк «Чёрное озеро»</h3>
+          <p>Круг примерно 700 метров: удобно бегать и просто ходить. Зимой — главный городской каток с кинопоказами, мастер-классами и фестивалем Авербуха.</p>
+          <span class="place__f">Каток зимой · кино на льду →</span>
+        </div>
+      </article>
+      <article class="place">
+        <img src="img/kazan-family-center-2.jpg" alt="Центр семьи «Казан»" loading="lazy">
+        <div class="place__b">
+          <span class="place__tg">Каток · зима</span>
+          <h3>Центр семьи «Казан»</h3>
+          <p>25 декабря вокруг «Чаши» открывается кольцевой каток «Шугалак»: около 3 000 м² льда, дорожка длиной 360 метров. Сезон — до середины марта.</p>
+          <span class="place__f">Каток «Шугалак» · с 25 декабря →</span>
+        </div>
+      </article>
+      <article class="place">
+        <img src="img/uram.jpg" alt="Экстрим-парк «УРАМ» в Казани: вид сверху" loading="lazy">
+        <div class="place__b">
+          <span class="place__tg">Экстрим-парк</span>
+          <h3>Экстрим-парк «УРАМ»</h3>
+          <p>Крупнейший всесезонный экстрим-парк России и Европы: 4,2 га скейт- и BMX-зон, воркаута и крытых павильонов на Кремлёвской набережной. Можно прийти посмотреть или попробовать самому.</p>
+          <a class="place__f" href="https://urampark.ru" target="_blank" rel="noopener">urampark.ru ↗</a>
+        </div>
+      </article>
+      <article class="place">
+        <img src="img/podrostok.jpg" alt="МБУ «Подросток»: занятия для подростков и молодёжи" loading="lazy">
+        <div class="place__b">
+          <span class="place__tg">Бесплатные секции</span>
+          <h3>МБУ «Подросток»</h3>
+          <p>70 клубов и 560 секций для подростков и молодёжи 14–35 лет по всему городу: спорт, творчество и дополнительные занятия. Горячая линия: 8-800-707-95-47.</p>
+          <a class="place__f" href="https://podrostok.tatar" target="_blank" rel="noopener">podrostok.tatar ↗</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="af-src">Часы работы, цены и условия проверяй на сайтах площадок перед поездкой — они могут меняться.</p>
+  </div>
+</section>
+
+<!-- АФИША КАЗАНИ -->
+<section class="sec sec--sand" id="afisha">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Афиша · Казань</span>
+      <h2 class="h2">Что происходит в городе <span class="hl">прямо сейчас</span></h2>
+      <p class="lead">Настоящие события Казани: можно прийти одному или с компанией. Это не наши встречи — мы собрали то, что уже идёт в городе. Даты и время сверены с афишей Дирекции парков и скверов Казани на 17 декабря 2026 года.</p>
+    </div>
+
+    <div class="af-stats" aria-label="Зима в парках Казани в цифрах">
+      <div class="af-stat"><b data-count="249">249</b><span>событий в парках за зиму</span></div>
+      <div class="af-stat"><b data-count="26">26</b><span>общественных пространств</span></div>
+      <div class="af-stat"><b data-count="18">18</b><span>парков, где зажгут ёлки</span></div>
+      <div class="af-stat"><b>0 ₽</b><span>вход на городские события</span></div>
+    </div>
+
+    <div class="af-filters" role="group" aria-label="Фильтр событий по темам">
+      <button type="button" class="af-chip is-on" data-filter="all">Все</button>
+      <button type="button" class="af-chip" data-filter="sport">Спорт и движение</button>
+      <button type="button" class="af-chip" data-filter="zozh">ЗОЖ</button>
+      <button type="button" class="af-chip" data-filter="nature">Природа</button>
+      <button type="button" class="af-chip" data-filter="holiday">Праздники</button>
+      <button type="button" class="af-chip af-chip--lucky" id="af-lucky">Мне повезёт</button>
+    </div>
+
+    <div class="af-grid" id="af-grid">
+      <article class="af-card" data-tags="sport zozh">
+        <span class="af-card__when">с 25 декабря</span>
+        <h3>Каток «Шугалак» у Центра семьи «Казан»</h3>
+        <p class="af-card__place">ул. Сибгата Хакима, 4 · вокруг «Чаши»</p>
+        <p class="af-card__lead">Кольцевой каток под открытым небом: около 3 000 м² льда и дорожка длиной 360 м.</p>
+        <div class="af-card__tags"><span>Спорт</span><span>ЗОЖ</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Каток · Спорт</p>
+          <h3>Каток «Шугалак» у Центра семьи «Казан»</h3>
+          <p class="af-modal__when">с 25 декабря 2026 · сезон до середины марта 2027</p>
+          <p>Кольцевой каток вокруг «Чаши» — новый зимний маршрут города. Площадь льда — 2 960 м², длина кольца — 360 м, одновременно на лёд могут выйти до 350 человек. Благодаря системе охлаждения лёд держится даже при +5 °C.</p>
+          <ul>
+            <li>25 декабря — открытие, в этот вечер покажут световое шоу фестиваля медиаискусства «НУР» (показы идут до 10 января).</li>
+            <li>В новогоднюю ночь каток работает.</li>
+            <li>Адрес: ул. Сибгата Хакима, 4.</li>
+            <li>Стоимость входа, прокат коньков и режим работы уточняются у площадки.</li>
+          </ul>
+          <p class="af-modal__src">Источники: <a href="https://kzn.ru/meriya/press-tsentr/novosti/v-den-otkrytiya-katka-shugalak-u-tsentra-semi-kazan-organizuyut-svetovoe-shou-nur" target="_blank" rel="noopener">kzn.ru</a>, <a href="https://protatarstan.ru/news/news/kogda-otkroetsia-katok-sugalak-u-casi-v-kazani-v-2026-godu-raspisanie-ceny-i-prokat-konkov" target="_blank" rel="noopener">protatarstan.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="holiday">
+        <span class="af-card__when">14 декабря — 28 февраля</span>
+        <h3>«Зима в парках»: 249 событий на 26 площадках</h3>
+        <p class="af-card__place">парки и общественные пространства Казани</p>
+        <p class="af-card__lead">Открытия ёлок, концерты, мастерские подарков, экскурсии и семейные праздники — вход свободный.</p>
+        <div class="af-card__tags"><span>Праздники</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Городская программа · Праздники</p>
+          <h3>«Зима в парках Казани: 2026–2027»</h3>
+          <p class="af-modal__when">14 декабря 2026 — 28 февраля 2027</p>
+          <p>Дирекция парков и скверов Казани запустила зимнюю программу: 249 событий на 26 общественных пространствах. Большинство из них бесплатные.</p>
+          <ul>
+            <li>Открытие ёлок пройдёт в 18 парках: 18 декабря, 16:00 — парк «Калейдоскоп»; 19 декабря, 15:00 — парк у театра кукол «Экият»; 19 декабря, 17:00 — бульвар по ул. Фучика; 20 декабря, 17:00 — парк им. Горького; 22 декабря, 18:00 — парк «Крылья Советов»; 25 декабря — Центр семьи «Казан»; 25 декабря, 18:30 — парк им. Урицкого; 29 декабря, 18:00 — парк «Сосновая роща».</li>
+            <li>25 декабря, 19:00 — 10-летие Горкинско-Ометьевского леса с кавер-группой «Швейцария».</li>
+            <li>26–28 декабря — мастерские подарков в шести парковых павильонах.</li>
+            <li>31 декабря, 18:00–03:00 — Новый год на катке в парке «Чёрное озеро».</li>
+            <li>2–4 января — гастроли театра «Пластилиновый дождь».</li>
+            <li>10 января, 12:00–15:00 — зимний семейный фестиваль в Горкинско-Ометьевском лесу.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru — «Зима в парках Казани: 2026–2027»</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="holiday">
+        <span class="af-card__when">31 декабря · 18:00–03:00</span>
+        <h3>Новый год на катке в парке «Чёрное озеро»</h3>
+        <p class="af-card__place">парк «Чёрное озеро»</p>
+        <p class="af-card__lead">Кавер-группа WEEKEND, Дед Мороз и Снегурочка, диджей и интерактивная программа на главном городском катке.</p>
+        <div class="af-card__tags"><span>Праздники</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Праздник</p>
+          <h3>Новогодняя ночь в парке «Чёрное озеро»</h3>
+          <p class="af-modal__when">31 декабря 2026 · 18:00–03:00</p>
+          <p>Парк «Чёрное озеро» снова станет одной из главных площадок города: на катке выступит кавер-группа WEEKEND, гостей ждут Дед Мороз и Снегурочка, музыка от паркового диджея и ведущие с интерактивной программой.</p>
+          <p>Встретить Новый год можно и у Центра семьи «Казан» — у самой высокой ёлки города.</p>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport holiday">
+        <span class="af-card__when">1–17 января</span>
+        <h3>Каток «Чёрного озера»: кинопоказы, фигурное катание и фест Авербуха</h3>
+        <p class="af-card__place">парк «Чёрное озеро»</p>
+        <p class="af-card__lead">В первые дни января — кино и стендап на льду, мастер-классы по фигурному катанию, а в середине месяца — «Зимний фест» Ильи Авербуха.</p>
+        <div class="af-card__tags"><span>Спорт</span><span>Праздники</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Каток · Спорт и праздники</p>
+          <h3>Январь на катке «Чёрного озера»</h3>
+          <p class="af-modal__when">1–17 января 2027</p>
+          <ul>
+            <li>1 января, 12:00–23:00 и 2 января, 10:00–23:00 — кинопоказы на катке («Один дома», «Гринч», «Анастасия», «Рождественская история» и другие).</li>
+            <li>3 января, 19:00 — стендап на катке: резиденты StandUp Club Kazan.</li>
+            <li>4–7 января, 10:00 и 14:00 — мастер-классы по фигурному катанию.</li>
+            <li>4, 5, 6, 9, 10 января, 19:00–20:00 — музыкальные вечера на льду.</li>
+            <li>8 января, 18:00 — вечер стихов «Зимние строки: читаем и скользим».</li>
+            <li>Середина января — «Зимний фест» от Ильи Авербуха: мастер-классы, лекции и ледовая программа с олимпийскими чемпионами. Точную дату объявят позже.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="zozh">
+        <span class="af-card__when">7 января · 10:00</span>
+        <h3>Праздник закаливания на озере Комсомольское</h3>
+        <p class="af-card__place">озеро Комсомольское · Дербышки</p>
+        <p class="af-card__lead">Показательный заплыв местных моржей и коллективные парения для всех желающих.</p>
+        <div class="af-card__tags"><span>ЗОЖ</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">ЗОЖ · Рождество</p>
+          <h3>Праздник закаливания на озере Комсомольское</h3>
+          <p class="af-modal__when">7 января 2027 · 10:00</p>
+          <p>Встречаем Рождество на озере Комсомольское вместе с местным сообществом моржей: показательный заплыв, праздничная программа и коллективные парения от приглашённых пар-мастеров.</p>
+          <ul>
+            <li>Прийти можно просто посмотреть и поддержать: купание в проруби — дело добровольное.</li>
+            <li>Тем, кому 12–14, — только вместе с родителями.</li>
+            <li>Есть сомнения по здоровью — сначала посоветуйся с врачом.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="nature zozh">
+        <span class="af-card__when">4–17 января</span>
+        <h3>Зимняя лаборатория «Горожанин-учёный»</h3>
+        <p class="af-card__place">Большое Голубое озеро · набережная Казанки</p>
+        <p class="af-card__lead">Лекция про реку подо льдом, экскурсии с биологами, лыжная прогулка и лаборатория снега и воды.</p>
+        <div class="af-card__tags"><span>Природа</span><span>ЗОЖ</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Экология · Природа</p>
+          <h3>Зимняя городская лаборатория «Горожанин-учёный»</h3>
+          <p class="af-modal__when">4–17 января 2027</p>
+          <p>Уже в четвёртый раз проект собирает всех, кому интересно, как устроена природа вокруг Казани.</p>
+          <ul>
+            <li>4 января, 12:00 — экскурсия по Русско-Немецкой Швейцарии с биологом Антоном Бортяковым.</li>
+            <li>6 января, 13:00 — лекция «Зимняя Казанка: что происходит с рекой подо льдом» (Дмитрий Иванов, Институт проблем экологии и недропользования АН РТ).</li>
+            <li>8 января, 11:00 — лыжная экскурсия.</li>
+            <li>10 января, 9:00 — орнитологическая экскурсия.</li>
+            <li>16 января, 13:00 — лаборатория снега и воды.</li>
+            <li>17 января, 13:00 — экскурсия «По следам животных» на снегоступах для самых активных участников.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport">
+        <span class="af-card__when">10 января · 12:00–15:00</span>
+        <h3>Зимний семейный фестиваль в Горкинско-Ометьевском лесу</h3>
+        <p class="af-card__place">Горкинско-Ометьевский лес</p>
+        <p class="af-card__lead">Футбол в валенках, ватрушки, снежный хоккей, полоса препятствий, фуд-корт и казанские диджеи.</p>
+        <div class="af-card__tags"><span>Спорт</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Фестиваль · Спорт</p>
+          <h3>Зимний семейный фестиваль</h3>
+          <p class="af-modal__when">10 января 2027 · 12:00–15:00</p>
+          <p>Последний день каникул — на зелёном поле Горкинско-Ометьевского леса: футбол в валенках, катание на ватрушках, снежный хоккей и полоса препятствий. После активностей — фуд-корт и музыка от казанских диджеев.</p>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="holiday">
+        <span class="af-card__when">1 января · 19:00–22:00</span>
+        <h3>«Ретро Новый год» в парке «Крылья Советов»</h3>
+        <p class="af-card__place">парк «Крылья Советов»</p>
+        <p class="af-card__lead">Концерт, дискотека под хиты 90-х и трансляция «Голубого огонька».</p>
+        <div class="af-card__tags"><span>Праздники</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Праздник</p>
+          <h3>«Ретро Новый год» в парке «Крылья Советов»</h3>
+          <p class="af-modal__when">1 января 2027 · 19:00–22:00</p>
+          <p>Традиционный праздник 1 января: концерт, дискотека под хиты 90-х и трансляция выпуска «Голубого огонька».</p>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="holiday">
+        <span class="af-card__when">2–4 января</span>
+        <h3>Театр «Пластилиновый дождь»: «Лунная рапсодия» в шести парках</h3>
+        <p class="af-card__place">парки Казани</p>
+        <p class="af-card__lead">Гастроли самарского уличного театра: спектакль о необычной Вселенной, где правит волшебство.</p>
+        <div class="af-card__tags"><span>Праздники</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Спектакль</p>
+          <h3>Гастроли театра «Пластилиновый дождь»</h3>
+          <p class="af-modal__when">2–4 января 2027</p>
+          <p>Самарский уличный театр покажет спектакль «Лунная рапсодия» — историю о необычной Вселенной, населённой удивительными существами.</p>
+          <ul>
+            <li>2 января, 16:00 — детский парк «Елмай»; 19:00 — бульвар «Ярдэм».</li>
+            <li>3 января, 16:00 — парк у ЖК «Салават Купере»; 19:00 — парк «Крылья Советов».</li>
+            <li>4 января, 16:00 — Горкинско-Ометьевский лес; 19:00 — сквер по ул. Мира.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="nature">
+        <span class="af-card__when">20 декабря — 14 февраля</span>
+        <h3>Орнитологические экскурсии по паркам и озёрам</h3>
+        <p class="af-card__place">озеро Комсомольское · парк Горького · Кабан · лес · Чёрное озеро</p>
+        <p class="af-card__lead">Прогулки с орнитологами: наблюдаем за зимующими птицами и учимся узнавать их по голосам.</p>
+        <div class="af-card__tags"><span>Природа</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Экскурсия · Природа</p>
+          <h3>Орнитологические экскурсии</h3>
+          <p class="af-modal__when">20 декабря 2026 — 14 февраля 2027</p>
+          <p>Участники узнают больше о пернатых обитателях парков Казани и понаблюдают за ними.</p>
+          <ul>
+            <li>20 декабря — озеро Комсомольское.</li>
+            <li>3 января — парк им. Горького.</li>
+            <li>17 января — набережная озера Кабан.</li>
+            <li>31 января — Горкинско-Ометьевский лес.</li>
+            <li>14 февраля — Чёрное озеро / Ленинский сад / Лядской сад.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://parkikazani.ru/poster/zima-v-parkakh-kazani-2027" target="_blank" rel="noopener">parkikazani.ru</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport">
+        <span class="af-card__when">30 апреля — 3 мая 2027</span>
+        <h3>СберПрайм Казанский марафон 2027</h3>
+        <p class="af-card__place">центр Казани · трасса мимо Кремля и Кул-Шариф</p>
+        <p class="af-card__lead">Четыре дня бега: детские забеги, 3,2 и 10 км, полумарафон и марафон. Регистрация уже открыта.</p>
+        <div class="af-card__tags"><span>Спорт</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Забег · Спорт</p>
+          <h3>СберПрайм Казанский марафон 2027</h3>
+          <p class="af-modal__when">30 апреля — 3 мая 2027</p>
+          <p>Один из крупнейших забегов России впервые пройдёт в четырёхдневном формате: у каждой дистанции свой день.</p>
+          <ul>
+            <li>30 апреля — детские забеги.</li>
+            <li>1 мая — дистанции 3,2 км и 10 км.</li>
+            <li>2 мая — полумарафон (21,1 км).</li>
+            <li>3 мая — марафон (42,2 км).</li>
+            <li>Регистрация открыта с 1 декабря 2026 года. Слоты платные: 3,2 км — 2 900 ₽, 10 км — 3 700 ₽, 21,1 км — 4 200 ₽, 42,2 км — 4 700 ₽ (цены — по данным Т—Ж на декабрь 2026). Онлайн-регистрация — до 21 апреля 2027 года.</li>
+          </ul>
+          <p class="af-modal__src">Источники: <a href="https://kzn.ru/meriya/press-tsentr/novosti/otkrylas-registratsiya-na-kazanskiy-marafon-2027" target="_blank" rel="noopener">kzn.ru</a>, <a href="https://t-j.ru/news/kazan-marathon-2027" target="_blank" rel="noopener">Т—Ж</a>, <a href="https://kazan.run/" target="_blank" rel="noopener">kazan.run</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport zozh">
+        <span class="af-card__when">Каждый день · 9:00–21:00</span>
+        <h3>Каток на Дубравной</h3>
+        <p class="af-card__place">ул. Дубравная, 2е · среди деревьев</p>
+        <p class="af-card__lead">Легендарный каток под открытым небом: свои коньки — 50 ₽/день, прокат — 250 ₽/час.</p>
+        <div class="af-card__tags"><span>Спорт</span><span>ЗОЖ</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Каток · Спорт</p>
+          <h3>Каток на Дубравной</h3>
+          <p class="af-modal__when">Ежедневно, 9:00–21:00, без выходных</p>
+          <p>Тот самый каток среди деревьев на Дубравной. Можно прийти со своими коньками или взять напрокат.</p>
+          <ul>
+            <li>Адрес: ул. Дубравная, 2е.</li>
+            <li>Со своими коньками — 50 ₽/день.</li>
+            <li>Прокат — 250 ₽/час.</li>
+            <li>Телефон: +7 (843) 259-43-12.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://t.me/kazankay/20070" target="_blank" rel="noopener">канал «Куда пойти в Казани», пост от 7 декабря 2026</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport">
+        <span class="af-card__when">Весь сезон</span>
+        <h3>Лыжные базы Казани: где покататься на беговых лыжах</h3>
+        <p class="af-card__place">8 площадок по городу и окрестностям</p>
+        <p class="af-card__lead">Горкинско-Ометьевский лес, «Локомотив», «Динамо», «Солнечный», Мирный, «Дубравная», Парк Победы, парк Горького.</p>
+        <div class="af-card__tags"><span>Спорт</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Лыжи · Спорт</p>
+          <h3>Лыжные базы Казани</h3>
+          <p class="af-modal__when">Зимний сезон 2026–2027</p>
+          <p>Где арендовать лыжи и покататься на беговых лыжах в Казани:</p>
+          <ul>
+            <li>Лыжная база в Горкинско-Ометьевском лесу — по будням 10:00–20:00, по выходным 9:00–20:00.</li>
+            <li>Стадион «Локомотив», ул. Футбольная, 1 — ежедневно 10:00–15:00.</li>
+            <li>База «Динамо», оз. Лебяжье — вт–вс 9:00–17:00.</li>
+            <li>Б/о «Солнечный», Горьковское шоссе, 102 — ежедневно 9:00–17:00.</li>
+            <li>Лыжно-биатлонный комплекс в п. Мирный, ул. Ново-Давликеевская, 2А, корп. 4 — ежедневно 9:00–21:00.</li>
+            <li>Лыжная база «Дубравная», ул. Дубравная, 2е — ежедневно 9:00–21:00.</li>
+            <li>Парк Победы — ежедневно 10:00–22:00.</li>
+            <li>Парк Горького и парк «Крылья Советов» — лыжня в черте города.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://t.me/kazankay/20135" target="_blank" rel="noopener">канал «Куда пойти в Казани», подборка от 13 декабря 2026</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport">
+        <span class="af-card__when">Сезон открыт</span>
+        <h3>Горнолыжный комплекс «Свияжские холмы»</h3>
+        <p class="af-card__place">Верхнеуслонский район · синяя трасса</p>
+        <p class="af-card__lead">Горнолыжный сезон открыт: работает синяя трасса, остальные откроют по готовности.</p>
+        <div class="af-card__tags"><span>Спорт</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Горные лыжи · Спорт</p>
+          <h3>Горнолыжный комплекс «Свияжские холмы»</h3>
+          <p class="af-modal__when">Сезон 2026–2027 · синяя трасса «1» работает с 10:00 до 21:00</p>
+          <p>Сезон на «Свияжских холмах» открыт: пока работает только синяя трасса «1», остальные трассы откроют по готовности.</p>
+          <ul>
+            <li>Цены до официального открытия — прошлогодние: 10 подъёмов — 1 900 / 2 900 ₽, 4 часа — 2 100 / 3 100 ₽.</li>
+            <li>Наличие трасс и расписание уточняй в комплексе перед поездкой.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://t.me/kazankay/20118" target="_blank" rel="noopener">канал «Куда пойти в Казани», пост от 11 декабря 2026</a></p>
+        </template>
+      </article>
+
+      <article class="af-card" data-tags="sport">
+        <span class="af-card__when">с 19 декабря</span>
+        <h3>Горнолыжный комплекс «Медная гора»</h3>
+        <p class="af-card__place">Кукмор, ул. Майская, 68</p>
+        <p class="af-card__lead">Открытие сезона 19 декабря. Подъёмник на 2 часа: будни — 750 ₽, выходные — 1 000 ₽.</p>
+        <div class="af-card__tags"><span>Спорт</span></div>
+        <button type="button" class="af-card__more">Подробнее</button>
+        <template>
+          <p class="af-modal__eyebrow">Горные лыжи · Спорт</p>
+          <h3>Горнолыжный комплекс «Медная гора»</h3>
+          <p class="af-modal__when">Открытие — 19 декабря 2026</p>
+          <p>Ещё один горнолыжный комплекс откроет двери в эту субботу, 19 декабря.</p>
+          <ul>
+            <li>Адрес: Кукмор, ул. Майская, 68.</li>
+            <li>Цена за подъёмник на 2 часа: будни — 750 ₽, выходные — 1 000 ₽, январь — 1 650 ₽.</li>
+          </ul>
+          <p class="af-modal__src">Источник: <a href="https://t.me/kazankay/20195" target="_blank" rel="noopener">канал «Куда пойти в Казани», пост от 17 декабря 2026</a></p>
+        </template>
+      </article>
+    </div>
+
+    <p class="af-src">Городские события бесплатные, но на некоторые нужна запись. Полная афиша — на <a href="https://parkikazani.ru/poster/" target="_blank" rel="noopener">parkikazani.ru</a>. Спортивные подборки — каток на Дубравной, лыжные базы, «Свияжские холмы», «Медная гора» — по данным канала «Куда пойти в Казани» (<a href="https://t.me/kazankay" target="_blank" rel="noopener">@kazankay</a>, 7–17 декабря 2026). События и даты меняются: перед выходом проверь анонс площадки.</p>
+  </div>
+</section>
+
+<!-- НАШИ СОБЫТИЯ -->
+<section class="sec" id="events">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Наши события</span>
+      <h2 class="h2">Что будет <span class="hl">в ближайшее время</span></h2>
+      <p class="lead">Количество мест ограничено. Запись — через форму или бота, это займёт 2–3 минуты.</p>
+    </div>
+
+    <div class="evs">
+      <article class="ev">
+        <div class="ev__top">
+          <div>
+            <span class="ev__tg">Квест</span>
+            <h3>«Здоровый город»</h3>
+          </div>
+          <div class="ev__d"><b>25</b><span>дек</span></div>
+        </div>
+        <div class="ev__b">
+          <ul class="ev__meta">
+            <li>16:00, примерно 1,5 часа</li>
+            <li>Молодёжный центр «Юность», ул. Дубравная</li>
+            <li>Для тех, кому 12–17. Можно приходить компанией</li>
+            <li>Бесплатно, приз за финал</li>
+          </ul>
+          <a class="btn btn--dark btn--wide" href="https://forms.gle/D2nARTrAyX5WGu5D7" target="_blank" rel="noopener">Записаться</a>
+        </div>
+      </article>
+
+      <article class="ev">
+        <div class="ev__top">
+          <div>
+            <span class="ev__tg">Мастерская</span>
+            <h3>«Выспаться — это как?»</h3>
+          </div>
+          <div class="ev__d"><b>24</b><span>дек</span></div>
+        </div>
+        <div class="ev__b">
+          <ul class="ev__meta">
+            <li>18:30, 50 минут</li>
+            <li>Кафе «Зелёная точка», ул. Профсоюзная</li>
+            <li>Для тех, кому 14–22</li>
+            <li>Бесплатно, перекус включён</li>
+          </ul>
+          <a class="btn btn--dark btn--wide" href="https://forms.gle/quG7uV8REdPQKqL57" target="_blank" rel="noopener">Записаться</a>
+        </div>
+      </article>
+
+      <article class="ev ev--soon">
+        <h3>Анонс следующей недели</h3>
+        <p>Следи за каналом: там публикуем даты и свободные места.</p>
+        <a class="btn btn--lime" href="#socials">Смотреть канал</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ЛЮДИ И БЛОГЕРЫ -->
+<section class="sec sec--sand" id="people">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Люди и блогеры</span>
+      <h2 class="h2">Голоса города, <span class="hl">которые стоит послушать</span></h2>
+      <p class="lead">Про движение, еду и сон рассказывают те, кому интересно самим. А ещё — друг проекта, городской канал «Куда пойти в Казани».</p>
+    </div>
+
+    <div class="askar">
+      <span class="askar__ava"><img src="img/askar.jpg" alt="Аскар, автор канала «Куда пойти в Казани»"></span>
+      <div class="askar__b">
+        <span class="askar__tag">Наш друг и партнёр</span>
+        <h3>Аскар — «Куда пойти в Казани»</h3>
+        <p>Городской канал об афише, местах и событиях Казани: что происходит в городе прямо сейчас, куда сходить на выходных и что посмотреть. Каждый день — новые подборки, розыгрыши и живые репортажи.</p>
+        <div class="askar__stats">
+          <div><b>83,7 тыс.</b><span>подписчиков</span></div>
+          <div><b>≈ 5</b><span>постов в день</span></div>
+          <div><b>4–5 тыс.</b><span>просмотров у поста</span></div>
+        </div>
+        <a class="btn btn--lime" href="https://t.me/kazankay" target="_blank" rel="noopener">Открыть канал в Telegram →</a>
+      </div>
+    </div>
+
+    <div class="blogs">
+      <article class="blog">
+        <div class="blog__ph"><img src="img/blogger-arina.jpg" alt="Арина, блог о беге" loading="lazy"><span class="blog__tg">Спорт</span></div>
+        <div class="blog__b">
+          <h3>Арина, 21</h3>
+          <p>Бегает по Кремлёвской набережной и рассказывает, как начать с 1 км и не бросить через неделю.</p>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="blog__ph"><img src="img/blogger-timur.jpg" alt="Тимур, блог о еде" loading="lazy"><span class="blog__tg">Еда</span></div>
+        <div class="blog__b">
+          <h3>Тимур, 23</h3>
+          <p>Показывает перекусы из «Пятёрочки» без подсчёта калорий: что взять с собой в универ или на тренировку.</p>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="blog__ph"><img src="img/blogger-nika.jpg" alt="Ника, блог о привычках" loading="lazy"><span class="blog__tg">Привычки</span></div>
+        <div class="blog__b">
+          <h3>Ника, 19</h3>
+          <p>Пишет про сон и утренние ритуалы: как ложиться вовремя, если сериал слишком хорош.</p>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="blog__ph"><img src="img/blogger-ramil.jpg" alt="Рамиль, блог о прогулках по Казани" loading="lazy"><span class="blog__tg">Прогулки</span></div>
+        <div class="blog__b">
+          <h3>Рамиль, 25</h3>
+          <p>Снимает маршруты по Казани: где погулять, чтобы не устать, и какой парк выбрать в выходной.</p>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="blog__ph"><img src="img/blogger-sasha.jpg" alt="Саша, блог о ментальном здоровье" loading="lazy"><span class="blog__tg">Творчество</span></div>
+        <div class="blog__b">
+          <h3>Саша, 18</h3>
+          <p>Рассказывает, как справляться с тревогой перед экзаменами без «просто не нервничай».</p>
+        </div>
+      </article>
+      <article class="blog">
+        <div class="blog__ph"><img src="img/blogger-dina.jpg" alt="Дина, блог о движении" loading="lazy"><span class="blog__tg">Движение</span></div>
+        <div class="blog__b">
+          <h3>Дина, 20</h3>
+          <p>Любит лёгкие тренировки и растяжку: показывает, как взбодриться за 10 минут дома.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- КАК ЭТО РАБОТАЕТ -->
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Как это работает</span>
+      <h2 class="h2">Простая цепочка <span class="hl">из пяти шагов</span></h2>
+    </div>
+    <ol class="how">
+      <li><em>1</em><b>Увидел анонс</b><span>В соцсетях или на этой странице.</span></li>
+      <li><em>2</em><b>Заполнил форму</b><span>Короткую, на пару минут — на событие или в волонтёры.</span></li>
+      <li><em>3</em><b>Получил подтверждение</b><span>И ссылку на чат, где всё расскажут.</span></li>
+      <li><em>4</em><b>Пришёл</b><span>Разминка, игры, разговоры — и перекус в середине.</span></li>
+      <li><em>5</em><b>Решил сам</b><span>Хочется ещё — приходи. Или просто запомнил. Оба варианта ок.</span></li>
+    </ol>
+    <p class="af-src">Здесь нет длинных договоров и «отчётов для HR». Только люди и то, что действительно интересно.</p>
+  </div>
+</section>
+
+<!-- ПАРТНЁРЫ -->
+<section class="sec" id="partners" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Партнёры</span>
+      <h2 class="h2">С кем мы делаем это <span class="hl">вместе</span></h2>
+      <p class="lead">На встречах помогают местные компании и центры. Логотипы появятся, когда согласуем публикацию.</p>
+    </div>
+    <div class="parts">
+      <article class="part">
+        <div class="plogo" aria-hidden="true">СМ</div>
+        <div>
+          <h3>«СпортМаркет Казань»</h3>
+          <p>Дают инвентарь для активностей и призы для победителей квестов.</p>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plogo" aria-hidden="true">ЗТ</div>
+        <div>
+          <h3>Кафе «Зелёная точка»</h3>
+          <p>Предоставляют пространство для встреч и полезные перекусы.</p>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plogo" aria-hidden="true">ЮН</div>
+        <div>
+          <h3>Молодёжный центр «Юность»</h3>
+          <p>Дают площадку для мероприятий.</p>
+        </div>
+      </article>
+    </div>
+    <div class="part-note">
+      <p>Если у тебя есть пространство, материалы или призы — напиши нам. Будем рады сделать проект вместе.</p>
+      <a class="btn btn--coral" href="mailto:hello@zozh-kzn.ru?subject=Партнёрство%20с%20проектом">Написать нам</a>
+    </div>
+  </div>
+</section>
+
+<!-- КОМАНДА -->
+<section class="sec sec--sand" id="team">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Команда</span>
+      <h2 class="h2">Кто всё это <span class="hl">придумывает</span></h2>
+    </div>
+    <div class="team">
+      <article class="mem">
+        <img src="team-anya.jpg" alt="Аня, координатор проекта">
+        <div class="mem__b">
+          <h3>Аня, <span>19</span></h3>
+          <p>Организует квесты и ведёт мастерскую про сон. Любит придумывать сюжеты.</p>
+        </div>
+      </article>
+      <article class="mem">
+        <img src="team-dima.jpg" alt="Дима, отвечает за движение">
+        <div class="mem__b">
+          <h3>Дима, <span>20</span></h3>
+          <p>Помогает с «движением»: придумывает лёгкие активности и ищет площадки.</p>
+        </div>
+      </article>
+      <article class="mem">
+        <img src="team-masha.jpg" alt="Маша, рассказывает про еду">
+        <div class="mem__b">
+          <h3>Маша, <span>17</span></h3>
+          <p>Рассказывает про еду просто и без морализаторства, собирает компанию на мастерские.</p>
+        </div>
+      </article>
+    </div>
+    <p class="team__note">Хочешь с нами? Можно прийти на одно событие, а можно остаться надолго. <a href="#forms">Пиши в форме «Стать волонтёром» →</a></p>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Отзывы</span>
+      <h2 class="h2">Как это <span class="hl">было</span></h2>
+      <p class="lead">Что говорят те, кто уже приходил на наши встречи.</p>
+    </div>
+    <div class="revs">
+      <article class="rev">
+        <p>Не похоже на урок про калории. Было весело, и теперь я смотрю на перекусы иначе.</p>
+        <b>Катя, 16</b>
+      </article>
+      <article class="rev">
+        <p>Хорошо, что нет давления. Можно просто попробовать и решить, подходит ли это тебе. Хочу ещё.</p>
+        <b>Макс, 18</b>
+      </article>
+      <article class="rev">
+        <p>Пришли с классом. Ребята расслабились, и оказалось, что тема про сон — это реально про нас.</p>
+        <b>София, 15</b>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ФОРМЫ -->
+<section class="sec sec--dark" id="forms">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Записаться</span>
+      <h2 class="h2">Три способа <span class="hl">сказать «я с вами»</span></h2>
+      <p class="lead">Заполни форму или напиши боту — заявка сразу у координатора.</p>
+    </div>
+
+    <div class="forms-grid">
+      <div class="frm">
+        <h3>Записаться на событие</h3>
+        <p>Имя, возраст, событие и контакт. Заполняешь — заявка сразу у координатора.</p>
+        <ul>
+          <li>Квест «Здоровый город» — 25 декабря, 16:00</li>
+          <li>Мастерская про сон — 24 декабря, 18:30</li>
+        </ul>
+        <a class="btn btn--lime btn--wide" href="https://max.ru/se15196907_bot" target="_blank" rel="noopener">Записаться в MAX-боте</a>
+        <p class="frm__alt">Открывается чат с ботом: выбираешь событие, пишешь контакт — всё. Занимает меньше минуты.</p>
+        <a class="btn btn--ghost btn--wide" href="https://t.me/zosh_kzn_bot" target="_blank" rel="noopener">Или в Telegram-боте</a>
+      </div>
+
+      <div class="frm">
+        <h3>Стать волонтёром</h3>
+        <p>Помогать можно по-разному — не только вести мероприятия. Имя и Telegram, дальше пара вопросов.</p>
+        <ul>
+          <li>Квесты, мастерские, движение</li>
+          <li>Фото и поиск площадок тоже нужны</li>
+        </ul>
+        <a class="btn btn--coral btn--wide" href="https://forms.gle/mbmEbBa2yfNhxjr18" target="_blank" rel="noopener">Заполнить анкету</a>
+        <p class="frm__alt">Одна короткая анкета: волонтёр, спонсор или другое. Ответим и обсудим детали.</p>
+      </div>
+
+      <div class="frm">
+        <h3>Расскажи, как было</h3>
+        <p>Имя, возраст, событие, оценка и пара слов — что понравилось и что улучшить. Отзывы публикуем только с твоего согласия.</p>
+        <ul>
+          <li>Пара минут</li>
+          <li>Имя можно не указывать</li>
+        </ul>
+        <a class="btn btn--sand btn--wide" href="https://forms.gle/ArJzXJSgbq6wBg8v6" target="_blank" rel="noopener">Оставить отзыв</a>
+        <p class="frm__alt">Откроется Google Форма.</p>
+      </div>
+    </div>
+
+    <div class="qrbox">
+      <img src="qr-volunteer.png" alt="QR-код на анкету волонтёра и спонсора">
+      <div>
+        <h3>Хочешь стать спонсором или волонтёром?</h3>
+        <p><b>Присоединяйся к нам — заполняй анкету.</b> Волонтёр ты или спонсор — напиши пару слов о себе, и мы свяжемся.</p>
+        <code>https://forms.gle/mbmEbBa2yfNhxjr18</code>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- СОЦСЕТИ -->
+<section class="sec" id="socials">
+  <div class="wrap">
+    <div class="head">
+      <span class="kick">Мы рядом</span>
+      <h2 class="h2">Где нас <span class="hl">найти</span></h2>
+      <p class="lead">Анонсы выходят в Telegram и VK. Там же можно задать вопрос напрямую координатору.</p>
+    </div>
+
+    <div class="socials">
+      <a class="soc" href="https://t.me/zozh_kzn" target="_blank" rel="noopener">
+        <span class="soc__ic ic-tg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.6 4.3 2.9 11.5c-1 .4-1 1.7.1 2l4.2 1.3 1.6 5c.2.6.9.8 1.4.4l2.5-2.3 4.4 3.2c.6.4 1.4.1 1.6-.6l3.4-15.4c.2-.9-.7-1.6-1.5-1.3zM9.4 14.9l-.4 3.3-.8-2.7 8.9-5.6-7.7 5z"/></svg></span>
+        <span><b>@zozh_kzn</b><span>Telegram · анонсы и чат</span></span>
+      </a>
+      <a class="soc" href="https://vk.com/zozh_bez_fanatizma_kzn" target="_blank" rel="noopener">
+        <span class="soc__ic ic-vk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12.7 17.3h1c.3 0 .4-.2.4-.5 0-1.6 1.1-2 1.8-.6l1 1.1h2.4l-.2-.4c-.9-1.4-1.8-2.3-2.1-3-.2-.4-.1-.6.2-1l1.9-2.6c.3-.4.2-.6-.2-.6h-1.6l-1.7 2.5c-.3.4-.6.5-.8.5-.2 0-.3-.1-.3-.5V9.6c0-.4-.1-.5-.4-.5h-2.3V11c.6.1.7.5.7 1v2c0 .3-.1.4-.3.4-.4 0-.9-.5-1.5-1.6-.7-1.2-1.1-2.2-1.1-2.7 0-.3-.1-.5-.4-.5H7.4c-.4 0-.5.2-.5.5 0 .7.4 2 1.5 4 .6 1 1.3 1.7 2 2.2.6.4 1.3.6 2.3.6z"/></svg></span>
+        <span><b>vk.com/zozh_bez_fanatizma_kzn</b><span>ВКонтакте · сообщество</span></span>
+      </a>
+      <a class="soc" href="https://max.ru/se15196907_bot" target="_blank" rel="noopener">
+        <span class="soc__ic ic-max" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V7l8 7 8-7v12"/></svg></span>
+        <span><b>MAX · бот записи</b><span>Записаться в чате</span></span>
+      </a>
+      <a class="soc" href="https://t.me/zosh_kzn_bot" target="_blank" rel="noopener">
+        <span class="soc__ic ic-tg" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.6 4.3 2.9 11.5c-1 .4-1 1.7.1 2l4.2 1.3 1.6 5c.2.6.9.8 1.4.4l2.5-2.3 4.4 3.2c.6.4 1.4.1 1.6-.6l3.4-15.4c.2-.9-.7-1.6-1.5-1.3zM9.4 14.9l-.4 3.3-.8-2.7 8.9-5.6-7.7 5z"/></svg></span>
+        <span><b>Telegram · бот записи</b><span>Записаться в один клик</span></span>
+      </a>
+      <a class="soc" href="https://www.instagram.com/zozh_bez_fanatizma_kzn" target="_blank" rel="noopener">
+        <span class="soc__ic ic-ig" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.9" cy="7.1" r="1.1" fill="#fff" stroke="none"/></svg></span>
+        <span><b>@zozh_bez_fanatizma_kzn</b><span>Instagram *</span></span>
+      </a>
+    </div>
+    <p class="hint">* Instagram принадлежит Meta, которая признана экстремистской организацией; её деятельность запрещена в РФ. Мы держим аккаунт на случай, если ты сам захочешь написать оттуда, но основной канал — Telegram и VK.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__g">
+    <div>
+      <a class="logo" href="#top">
+        <span class="logo__mk" aria-hidden="true"><svg viewBox="0 0 100 100" role="img" aria-label="Логотип: яблоко с людьми и ростками"><path d="M50 24c-3-8 2-15 10-18 1 9-3 15-10 18z" fill="#7cb342"/><path d="M51 24c3-8-1-14-9-16-1 8 2 14 9 16z" fill="#8bc34a"/><path d="M50 26c-16 0-28 12-28 28 0 14 11 26 25 26 2 0 3-2 3-2s1 2 3 2c14 0 25-12 25-26 0-16-12-28-28-28z" fill="none" stroke="#0d5c2e" stroke-width="5" stroke-linejoin="round"/><path d="M72 56l6 6c3 3 3 8 0 11" fill="none" stroke="#0d5c2e" stroke-width="5" stroke-linecap="round"/><g fill="#8bc34a"><circle cx="38" cy="45" r="4"/><circle cx="62" cy="45" r="4"/><path d="M30 72c0-8 4-16 8-16s6 8 6 16z"/><path d="M70 72c0-8-4-16-8-16s-6 8-6 16z"/><rect x="45" y="62" width="10" height="12" rx="2"/></g><g fill="#0d5c2e"><rect x="33" y="60" width="5" height="10" rx="1"/><rect x="62" y="60" width="5" height="10" rx="1"/></g></svg></span>
+        <span>ЗОЖ без фанатизма<small>© 2026</small></span>
+      </a>
+      <p class="foot__tag">Квесты, мастерские и движение для подростков и молодёжи в Казани.</p>
+      <div class="foot__soc">
+        <a href="https://t.me/zozh_kzn" target="_blank" rel="noopener" aria-label="Telegram-канал"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.6 4.3 2.9 11.5c-1 .4-1 1.7.1 2l4.2 1.3 1.6 5c.2.6.9.8 1.4.4l2.5-2.3 4.4 3.2c.6.4 1.4.1 1.6-.6l3.4-15.4c.2-.9-.7-1.6-1.5-1.3z"/></svg></a>
+        <a href="https://vk.com/zozh_bez_fanatizma_kzn" target="_blank" rel="noopener" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12.7 17.3h1c.3 0 .4-.2.4-.5 0-1.6 1.1-2 1.8-.6l1 1.1h2.4l-.2-.4c-.9-1.4-1.8-2.3-2.1-3-.2-.4-.1-.6.2-1l1.9-2.6c.3-.4.2-.6-.2-.6h-1.6l-1.7 2.5c-.3.4-.6.5-.8.5-.2 0-.3-.1-.3-.5V9.6c0-.4-.1-.5-.4-.5h-2.3V11c.6.1.7.5.7 1v2c0 .3-.1.4-.3.4-.4 0-.9-.5-1.5-1.6-.7-1.2-1.1-2.2-1.1-2.7 0-.3-.1-.5-.4-.5H7.4c-.4 0-.5.2-.5.5 0 .7.4 2 1.5 4 .6 1 1.3 1.7 2 2.2.6.4 1.3.6 2.3.6z"/></svg></a>
+        <a href="https://max.ru/se15196907_bot" target="_blank" rel="noopener" aria-label="MAX-бот записи"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V7l8 7 8-7v12"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Контакты</h4>
+      <ul>
+        <li>Координатор: Аня</li>
+        <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+        <li><a href="https://t.me/anna_zozh_kzn" target="_blank" rel="noopener">@anna_zozh_kzn</a></li>
+        <li><a href="mailto:hello@zozh-kzn.ru">hello@zozh-kzn.ru</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Разделы</h4>
+      <ul>
+        <li><a href="#kazan">Наша Казань</a></li>
+        <li><a href="#afisha">Афиша Казани</a></li>
+        <li><a href="#places">Куда сходить</a></li>
+        <li><a href="#events">Наши события</a></li>
+        <li><a href="#forms">Стать волонтёром</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot__b">
+    <span>© 2026 «ЗОЖ без фанатизма» · Казань</span>
+    <span>Фото Казани — Wikimedia Commons (CC BY-SA). Фото встреч — архив проекта.</span>
+  </div>
+</footer>
+
+<div class="af-modal" id="af-modal" hidden>
+  <div class="af-modal__backdrop" data-af-close></div>
+  <div class="af-modal__box" role="dialog" aria-modal="true" aria-label="Подробнее о событии" tabindex="-1">
+    <button type="button" class="af-modal__x" data-af-close aria-label="Закрыть">×</button>
+    <div class="af-modal__body" id="af-modal-body"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  /* ---------- крутящийся билборд ---------- */
+  var bb = document.getElementById("bb");
+  if (bb) {
+    var slides = Array.prototype.slice.call(bb.querySelectorAll(".bb__slide"));
+    var dots = Array.prototype.slice.call(bb.querySelectorAll(".bb__dot"));
+    var cur = document.getElementById("bb-cur");
+    var bar = document.getElementById("bb-bar");
+    var prev = document.getElementById("bb-prev");
+    var next = document.getElementById("bb-next");
+    var i = 0, timer = null, DUR = 6500, paused = false;
+
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+    function restartBar() {
+      if (!bar) return;
+      bar.style.transition = "none";
+      bar.style.width = "0%";
+      void bar.offsetWidth;
+      bar.style.transition = "width " + DUR + "ms linear";
+      bar.style.width = "100%";
+    }
+
+    function show(n) {
+      i = (n + slides.length) % slides.length;
+      slides.forEach(function (s, k) {
+        s.classList.toggle("is-on", k === i);
+        s.setAttribute("aria-hidden", k === i ? "false" : "true");
+      });
+      dots.forEach(function (d, k) {
+        d.classList.toggle("is-on", k === i);
+        d.setAttribute("aria-selected", k === i ? "true" : "false");
+      });
+      if (cur) cur.textContent = pad(i + 1);
+      restartBar();
+    }
+
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() { stop(); if (paused) return; timer = setInterval(function () { show(i + 1); }, DUR); }
+    function go(n) { show(n); start(); }
+
+    dots.forEach(function (d) {
+      d.addEventListener("click", function () { go(parseInt(d.getAttribute("data-go"), 10)); });
+    });
+    if (prev) prev.addEventListener("click", function () { go(i - 1); });
+    if (next) next.addEventListener("click", function () { go(i + 1); });
+
+    bb.addEventListener("mouseenter", function () { paused = true; stop(); });
+    bb.addEventListener("mouseleave", function () { paused = false; restartBar(); start(); });
+    bb.addEventListener("focusin", function () { paused = true; stop(); });
+    bb.addEventListener("focusout", function () { paused = false; restartBar(); start(); });
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) stop(); else if (!paused) { restartBar(); start(); }
+    });
+
+    show(0);
+    start();
+  }
+
+  /* ---------- афиша: модалка, фильтр, «мне повезёт» ---------- */
+  var modal = document.getElementById("af-modal");
+  if (modal) {
+    var modalBody = document.getElementById("af-modal-body");
+    var lastFocus = null;
+
+    function openCard(card) {
+      var tpl = card.querySelector("template");
+      if (!tpl) return;
+      modalBody.innerHTML = "";
+      modalBody.appendChild(tpl.content.cloneNode(true));
+      modal.hidden = false;
+      document.body.classList.add("af-modal-open");
+      lastFocus = document.activeElement;
+      var x = modal.querySelector(".af-modal__x");
+      if (x) x.focus();
+    }
+
+    function closeModal() {
+      if (modal.hidden) return;
+      modal.hidden = true;
+      document.body.classList.remove("af-modal-open");
+      modalBody.innerHTML = "";
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll(".af-card"), function (card) {
+      card.addEventListener("click", function (e) {
+        if (e.target.closest("a")) return;
+        openCard(card);
+      });
+    });
+
+    Array.prototype.forEach.call(modal.querySelectorAll("[data-af-close]"), function (el) {
+      el.addEventListener("click", closeModal);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.hidden) closeModal();
+    });
+
+    var chips = document.querySelectorAll(".af-chip[data-filter]");
+    var grid = document.getElementById("af-grid");
+    var cards = grid ? grid.querySelectorAll(".af-card") : [];
+
+    function matches(card, f) {
+      return f === "all" || (" " + (card.getAttribute("data-tags") || "") + " ").indexOf(" " + f + " ") > -1;
+    }
+
+    Array.prototype.forEach.call(chips, function (chip) {
+      chip.addEventListener("click", function () {
+        Array.prototype.forEach.call(chips, function (c) { c.classList.toggle("is-on", c === chip); });
+        var f = chip.getAttribute("data-filter");
+        Array.prototype.forEach.call(cards, function (card) {
+          if (matches(card, f)) card.removeAttribute("hidden");
+          else card.setAttribute("hidden", "");
+        });
+      });
+    });
+
+    var lucky = document.getElementById("af-lucky");
+    if (lucky) {
+      lucky.addEventListener("click", function () {
+        var visible = Array.prototype.filter.call(cards, function (c) { return !c.hasAttribute("hidden"); });
+        var pool = visible.length ? visible : Array.prototype.slice.call(cards);
+        if (!pool.length) return;
+        openCard(pool[Math.floor(Math.random() * pool.length)]);
+      });
+    }
+  }
+
+  /* ---------- счётчики ---------- */
+  function setNum(el, v) {
+    var t = null;
+    for (var n = el.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 3 && n.nodeValue.trim()) { t = n; break; }
+    }
+    if (t) t.nodeValue = String(v); else el.textContent = String(v);
+  }
+
+  var nums = document.querySelectorAll("[data-count]");
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (nums.length && "IntersectionObserver" in window && !reduced) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        io.unobserve(el);
+        var target = parseInt(el.getAttribute("data-count"), 10) || 0;
+        var t0 = null;
+        function step(ts) {
+          if (!t0) t0 = ts;
+          var p = Math.min(1, (ts - t0) / 900);
+          setNum(el, Math.round(target * (1 - Math.pow(1 - p, 3))));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        setNum(el, 0);
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.4 });
+    Array.prototype.forEach.call(nums, function (n) { io.observe(n); });
+  }
+})();
+
+(function () {
+  /* ---------- фотокаталог: слайдер ---------- */
+  var pg = document.getElementById("pg");
+  if (!pg) return;
+  var slides = Array.prototype.slice.call(pg.querySelectorAll(".pg__slide"));
+  var thumbs = Array.prototype.slice.call(pg.querySelectorAll(".pg__thumb"));
+  var strip = document.getElementById("pg-strip");
+  var cap = document.getElementById("pg-cap");
+  var cur = document.getElementById("pg-cur");
+  var bar = document.getElementById("pg-bar");
+  var prev = document.getElementById("pg-prev");
+  var next = document.getElementById("pg-next");
+  var CAPS = ["Игровая разминка", "Полоса препятствий", "Карта маршрута: объясняем задания", "Верёвочный курс", "Новогоднее представление", "Набережная Казанки с высоты", "Подвижные игры на траве", "Игровая программа в музее", "Настольный теннис", "Экскурсия на выставке", "Лыжная прогулка", "Танцевальная разминка", "Городская экскурсия", "Зарядка в парке", "Пробежка у Кремля", "Весёлые старты", "Квест в лесу", "Праздник в парке", "Фестиваль на поляне", "Закат на поляне", "Лекция в зале", "Забег на стадионе"];
+  var i = 0, timer = null, DUR = 4200, paused = false;
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function restartBar() {
+    if (!bar) return;
+    bar.style.transition = "none";
+    bar.style.width = "0%";
+    void bar.offsetWidth;
+    bar.style.transition = "width " + DUR + "ms linear";
+    bar.style.width = "100%";
+  }
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach(function (s, k) { s.classList.toggle("is-on", k === i); });
+    thumbs.forEach(function (t, k) {
+      t.classList.toggle("is-on", k === i);
+      if (k === i && strip) {
+        var left = t.offsetLeft - (strip.clientWidth - t.offsetWidth) / 2;
+        if (strip.scrollTo) strip.scrollTo({ left: left, behavior: "smooth" });
+      }
+    });
+    if (cap) cap.textContent = CAPS[i] || "";
+    if (cur) cur.textContent = pad(i + 1);
+    restartBar();
+  }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function start() { stop(); if (paused) return; timer = setInterval(function () { show(i + 1); }, DUR); }
+  function go(n) { show(n); start(); }
+
+  thumbs.forEach(function (t) {
+    t.addEventListener("click", function () { go(parseInt(t.getAttribute("data-go"), 10)); });
+  });
+  if (prev) prev.addEventListener("click", function () { go(i - 1); });
+  if (next) next.addEventListener("click", function () { go(i + 1); });
+  pg.addEventListener("mouseenter", function () { paused = true; stop(); });
+  pg.addEventListener("mouseleave", function () { paused = false; restartBar(); start(); });
+  pg.addEventListener("focusin", function () { paused = true; stop(); });
+  pg.addEventListener("focusout", function () { paused = false; restartBar(); start(); });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) stop(); else if (!paused) { restartBar(); start(); }
+  });
+
+  show(0);
+  start();
+})();
+</script>
+</body>
+</html>
